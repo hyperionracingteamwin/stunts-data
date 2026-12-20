@@ -163,6 +163,26 @@
       "youtubeUrl": "https://youtu.be/-RDfKFiSqh0",
       "note": "Bench figures are experimental simulation estimates; 128.85 s is the autonomous Restunts benchmark.",
       "thumbnail": "thumbnails/NSXR_GAME.png"
+    },
+    {
+      "code": "917P",
+      "name": "Porsche 917/20 Pink Pig",
+      "category": "Hypercar",
+      "date": "2026-12-20",
+      "lapSeconds": 101.25,
+      "maxLapMph": 185.6,
+      "averageLapMph": 124.1,
+      "topKph": 356.03,
+      "acceleration100": 3.63,
+      "powerHp": 548,
+      "testsPassed": 7,
+      "testsTotal": 7,
+      "track": "TOPSTNT.TRK",
+      "replay": "L917P001.RPL",
+      "reportPath": "reports/HRT_HOMOLOGATION_917P.html",
+      "youtubeUrl": "https://youtu.be/v9rhTE8XGSM",
+      "thumbnail": "thumbnails/917P_GAME.png",
+      "note": "Experimental CAR.RES simulation estimates. The report summary gives 0–100 km/h as 3.63 s; detailed protocol 04 gives 3.65 s. The 101.25 s lap is the reported autonomous TOPSTUNTS benchmark. Thumbnail rendered from the 917P 3SH with a software renderer."
     }
   ]
 }
