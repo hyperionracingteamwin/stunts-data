@@ -169,7 +169,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 30px;color:var(--muted);f
   <nav class="toplinks" aria-label="Main sections"><a href="#garage-mods">Garage &amp; Mods</a><a class="toplink-aptera" href="#aptera-solar-ev" aria-label="Jump to Aptera Solar EV mod pack">☀ APTERA</a><a href="./homologation/index.html">TOP STUNTS</a><a href="#replays">Competition RPL</a><a class="toplink-utility" href="https://hyperionracingteam.win/">Team website ↗</a><a class="toplink-utility" href="https://github.com/hyperionracingteamwin/stunts-data" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
 </div></header>
 <main class="wrap">
-  <div class="intro"><div><span class="eyebrow">The Stunts workshop</span><h1>The Stunts<br>mod garage.</h1><p>Fourteen Stunts projects. Custom cars, animated intros, native music and final racing replays for the classic DOS game <em>Stunts</em>.</p></div><div class="intro-mark" aria-hidden="true">14<small>STUNTS PROJECTS</small></div></div>
+  <div class="intro"><div><span class="eyebrow">The Stunts workshop</span><h1>The Stunts<br>mod garage.</h1><p><span id="project-count-text">17</span> Stunts projects. Custom cars, animated intros, native music and final racing replays for the classic DOS game <em>Stunts</em>.</p></div><div class="intro-mark" aria-hidden="true"><span id="project-count-mark">17</span><small>STUNTS PROJECTS</small></div></div>
 <nav class="hub-nav" aria-label="Explore Hyperion Racing Team">
   <a class="hub-tile hub-garage" href="#garage-mods">
     <span class="hub-index">01 / MOD GARAGE</span>
@@ -458,7 +458,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 30px;color:var(--muted);f
   </div>
   <div class="feature-visual"><img src="./packs/porsche-917-20-pink-pig/cover.png" alt="Porsche 917/20 Pink Pig 3SH model visualization" width="320" height="200" loading="lazy"><span class="cover-caption">917P · 3SH MODEL VISUALIZATION · 320 × 200</span></div>
 </article>
-<p class="pack-note">Seventeen published projects for Stunts 1.1 VGA. Install each edition in its own copy of the game.<a href="#replays">Explore the final race replays ↓</a></p>
+<p class="pack-note"><span id="project-count-note">17</span> published projects for Stunts 1.1 VGA. Install each edition in its own copy of the game.<a href="#replays">Explore the final race replays ↓</a></p>
   <div class="section-title" id="catalog"><h2>Explore the archive</h2><p>Live index of the public GitHub repository</p></div>
   <div class="tools"><input id="search" class="search" type="search" placeholder="Search cars, tracks, mods, folders or replays…" aria-label="Search files"><button class="small-btn" id="refresh" type="button">Refresh</button></div>
   <div class="tabs" role="tablist" aria-label="Archive category"><button type="button" class="tab" data-group="all" role="tab" aria-selected="true">All</button><button type="button" class="tab" data-group="packs" role="tab" aria-selected="false">Complete Packs</button><button type="button" class="tab" data-group="car" role="tab" aria-selected="false">Cars</button><button type="button" class="tab" data-group="tracks" role="tab" aria-selected="false">Tracks</button><button type="button" class="tab" data-group="mods" role="tab" aria-selected="false">Mods</button><button type="button" class="tab" data-group="rpl" role="tab" aria-selected="false">Replays</button></div>
@@ -566,6 +566,7 @@ async function readCatalog(){try{const r=await fetch('./catalog.json',{cache:'no
 function localFile(path){return './'+path.split('/').map(encodeURIComponent).join('/');}
 function setupFeatured(catalog){
   const packs=catalog.packs||[{...catalog.featured,id:'back-to-the-future'}];
+  for(const id of ['project-count-text','project-count-mark','project-count-note']){const el=$(id);if(el)el.textContent=String(packs.length);}
   for(const pack of packs){
     const section=document.querySelector('[data-pack="'+pack.id+'"]');if(!section)continue;
     const link=section.querySelector('.pack-download');link.href=localFile(pack.archive);link.download=pack.archive.split('/').pop();
