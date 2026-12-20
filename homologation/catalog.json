@@ -143,6 +143,25 @@
       "youtubeUrl": "https://youtu.be/8VN-GdUd6CM",
       "thumbnail": "thumbnails/E2AV.png",
       "note": "Bench figures are experimental simulation estimates; the autonomous TOPSTUNTS lap is reported in the supplied HTML. Cover image from the Peugeot pack."
+    },
+    {
+      "code": "NSXR",
+      "name": "Honda NSX-R Type R 1992",
+      "category": "Supercar",
+      "date": "2026-12-20",
+      "lapSeconds": 128.85,
+      "maxLapMph": 140.7,
+      "averageLapMph": 96.8,
+      "topKph": 270.6,
+      "acceleration100": 4.98,
+      "powerHp": 243,
+      "testsPassed": 7,
+      "testsTotal": 7,
+      "track": "TOPSTNT.TRK",
+      "replay": "LNSXR001.RPL",
+      "reportPath": "reports/HRT_HOMOLOGATION_NSXR.html",
+      "youtubeUrl": "https://youtu.be/-RDfKFiSqh0",
+      "note": "Bench figures are experimental simulation estimates; 128.85 s is the autonomous Restunts benchmark."
     }
   ]
 }
