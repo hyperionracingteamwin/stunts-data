@@ -161,7 +161,8 @@
       "replay": "LNSXR001.RPL",
       "reportPath": "reports/HRT_HOMOLOGATION_NSXR.html",
       "youtubeUrl": "https://youtu.be/-RDfKFiSqh0",
-      "note": "Bench figures are experimental simulation estimates; 128.85 s is the autonomous Restunts benchmark."
+      "note": "Bench figures are experimental simulation estimates; 128.85 s is the autonomous Restunts benchmark.",
+      "thumbnail": "thumbnails/NSXR_GAME.png"
     }
   ]
 }
