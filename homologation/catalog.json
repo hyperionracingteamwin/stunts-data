@@ -90,7 +90,7 @@
       "lapSeconds": 105.55,
       "maxLapMph": 190.7,
       "averageLapMph": 118.5,
-      "topKph": 331.0,
+      "topKph": 331,
       "acceleration100": 2.16,
       "powerHp": 1468,
       "testsPassed": 7,
@@ -123,6 +123,26 @@
       "youtubeUrl": "https://youtu.be/C_zWnwk1k0o",
       "thumbnail": "thumbnails/PURE_VGA_320x200.png",
       "note": "The source summary gives 0–100 km/h as 1.57 s; detailed protocol 04 gives 1.60 s. Both values are preserved. Bench figures are experimental CAR.RES simulation estimates, not original GAME.EXE measurements or real-world testing. The 82.90 s autonomous Restunts benchmark is distinct from the edited YouTube hotlap. The report was supplied separately and is not established as a rerun against final pack 021."
+    },
+    {
+      "code": "E2AV",
+      "name": "Peugeot 205 T16 Evo 2",
+      "category": "Hypercar",
+      "date": "2026-12-20",
+      "lapSeconds": 141.05,
+      "maxLapMph": 144.3,
+      "averageLapMph": 88.4,
+      "topKph": 246.02,
+      "acceleration100": 2.76,
+      "powerHp": 376,
+      "testsPassed": 7,
+      "testsTotal": 7,
+      "track": "TOPSTNT.TRK",
+      "replay": "LE2AV001.RPL",
+      "reportPath": "reports/HRT_HOMOLOGATION_E2AV.html",
+      "youtubeUrl": "https://youtu.be/8VN-GdUd6CM",
+      "thumbnail": "thumbnails/E2AV.png",
+      "note": "Bench figures are experimental simulation estimates; the autonomous TOPSTUNTS lap is reported in the supplied HTML. Cover image from the Peugeot pack."
     }
   ]
 }
