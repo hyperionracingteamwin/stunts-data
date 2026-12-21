@@ -650,12 +650,12 @@
       "id": "toyota-rav4-hybrid-exclusive-2017",
       "number": "18",
       "title": "Toyota RAV4 Hybrid AWD Exclusive 2017",
-      "subtitle": "RAV4 · V14 · Driven by Alain il Professore since 2017",
+      "subtitle": "RAV4 · V15 · Driven by Alain il Professore since 2017",
       "car": "Toyota RAV4 Hybrid AWD Exclusive (2017)",
-      "description": "Alain il Professore’s private ride joins Stunts: a midnight-blue 2017 Toyota RAV4 Hybrid AWD Exclusive with a custom VGA cockpit, two-position P/D lever, corrected rear spoiler and native dynamic brake-light selector.",
-      "archive": "packs/toyota-rav4-hybrid-exclusive-2017/Toyota_RAV4_Exclusive_2017_V14.zip",
-      "cover": "packs/toyota-rav4-hybrid-exclusive-2017/cover.png",
-      "version": "V14",
+      "description": "Alain il Professore’s private ride joins Stunts: a midnight-blue 2017 Toyota RAV4 Hybrid AWD Exclusive with stylized Toyota emblems, three dynamic brake lights and a revised two-position P/D lever. D activates at 1.04 km/h in the tested launch; P returns at rest.",
+      "archive": "packs/toyota-rav4-hybrid-exclusive-2017/Toyota_RAV4_Exclusive_2017_V15.zip",
+      "cover": "packs/toyota-rav4-hybrid-exclusive-2017/cover_v15.png",
+      "version": "V15",
       "platform": "Stunts 1.1 VGA · Windows / DOSBox on Windows",
       "author": "Driven by Alain il Professore since 2017 · Hyperion Racing Team",
       "tags": [
@@ -664,17 +664,17 @@
         "P/D cockpit",
         "Reversible installer"
       ],
-      "install": "Close Stunts and DOSBox. Extract the complete Toyota RAV folder into the Stunts game directory. Double-click INSTALL.CMD; it checks hashes and backs up prior RAV4 files. It also upgrades an intact V13 while retaining the first backup. Restore using V14 UNINSTALL.CMD. Windows PowerShell required.",
-      "bytes": 42870,
-      "sha256": "0966db5b3086da0fe4c67627995453708741af3c0e8c7e3192456a552260a3f8",
+      "install": "Close Stunts and DOSBox. Extract the complete Toyota RAV folder into the Stunts game directory. Double-click INSTALL.CMD; it checks hashes and backs up prior RAV4 files. It upgrades an intact V13 or V14 while retaining the first backup. Restore using V15 UNINSTALL.CMD. Windows PowerShell required.",
+      "bytes": 68355,
+      "sha256": "a778c19d403cea43198833348554db5f1bc56adf813289cd785dd77348e73781",
       "download_enabled": true,
       "cover_width": 320,
       "cover_height": 200,
-      "cover_caption": "RAV4 · ILLUSTRATED 3SH RENDER · 320 × 200 · VGA",
-      "cover_alt": "Midnight-blue Toyota RAV4 Hybrid on a winding illustrated country road, rendered from the native RAV4 3SH geometry.",
-      "notes": "V14 changes 22 brake-light material bytes from fixed material 46 to native selector 45. The V13 spoiler geometry and ordering are preserved. V13 spoiler fix confirmed by Alain in game; V14 brake-light behavior awaits in-game confirmation. Windows PowerShell install/restore and V13 upgrade tested; CMD launcher checked statically. Cover uses exact native body polygon coordinates with artistic shading and approximated type-12 wheels.",
-      "bitmap": "packs/toyota-rav4-hybrid-exclusive-2017/cover.bmp",
-      "cover_version": "1"
+      "cover_caption": "RAV4 V15 · ILLUSTRATED 3SH RENDER · 320 × 200 · VGA",
+      "cover_alt": "Midnight-blue Toyota RAV4 Hybrid on a winding illustrated country road, rendered from the V15 native RAV4 3SH geometry.",
+      "notes": "V15 adds stylized front/rear Toyota emblems, corrects the two rear light triangles and adds a dynamic third brake light to the spoiler. Three lights verified in ReStunts replay; the automatic shift selects D at 1.037 km/h and P at zero in the tested launch/stop. Native RPM-trigger and gearbox visibility limits remain. Replay: 0–100 km/h 8.30 s, maximum 180.32 km/h. Windows PowerShell install/restore and V14 upgrade tested; CMD launcher checked statically. Cover renders native polygons with artistic shading and approximated type-12 wheels. The V14 archive remains available in the repository.",
+      "bitmap": "packs/toyota-rav4-hybrid-exclusive-2017/cover_v15.bmp",
+      "cover_version": "2"
     }
   ],
   "replay_collections": [
