@@ -645,6 +645,36 @@
       "notes": "Original ZIP preserved. Cover is a static visualization of the model with approximate material shading. Installer and in-game operation were not run during publication.",
       "bitmap": "packs/porsche-917-20-pink-pig/cover.bmp",
       "cover_version": "2"
+    },
+    {
+      "id": "toyota-rav4-hybrid-exclusive-2017",
+      "number": "18",
+      "title": "Toyota RAV4 Hybrid AWD Exclusive 2017",
+      "subtitle": "RAV4 · V14 · Driven by Alain il Professore since 2017",
+      "car": "Toyota RAV4 Hybrid AWD Exclusive (2017)",
+      "description": "Alain il Professore’s private ride joins Stunts: a midnight-blue 2017 Toyota RAV4 Hybrid AWD Exclusive with a custom VGA cockpit, two-position P/D lever, corrected rear spoiler and native dynamic brake-light selector.",
+      "archive": "packs/toyota-rav4-hybrid-exclusive-2017/Toyota_RAV4_Exclusive_2017_V14.zip",
+      "cover": "packs/toyota-rav4-hybrid-exclusive-2017/cover.png",
+      "version": "V14",
+      "platform": "Stunts 1.1 VGA · Windows / DOSBox on Windows",
+      "author": "Driven by Alain il Professore since 2017 · Hyperion Racing Team",
+      "tags": [
+        "2017 · Hybrid AWD",
+        "Midnight blue",
+        "P/D cockpit",
+        "Reversible installer"
+      ],
+      "install": "Close Stunts and DOSBox. Extract the complete Toyota RAV folder into the Stunts game directory. Double-click INSTALL.CMD; it checks hashes and backs up prior RAV4 files. It also upgrades an intact V13 while retaining the first backup. Restore using V14 UNINSTALL.CMD. Windows PowerShell required.",
+      "bytes": 42870,
+      "sha256": "0966db5b3086da0fe4c67627995453708741af3c0e8c7e3192456a552260a3f8",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "RAV4 · ILLUSTRATED 3SH RENDER · 320 × 200 · VGA",
+      "cover_alt": "Midnight-blue Toyota RAV4 Hybrid on a winding illustrated country road, rendered from the native RAV4 3SH geometry.",
+      "notes": "V14 changes 22 brake-light material bytes from fixed material 46 to native selector 45. The V13 spoiler geometry and ordering are preserved. V13 spoiler fix confirmed by Alain in game; V14 brake-light behavior awaits in-game confirmation. Windows PowerShell install/restore and V13 upgrade tested; CMD launcher checked statically. Cover uses exact native body polygon coordinates with artistic shading and approximated type-12 wheels.",
+      "bitmap": "packs/toyota-rav4-hybrid-exclusive-2017/cover.bmp",
+      "cover_version": "1"
     }
   ],
   "replay_collections": [
