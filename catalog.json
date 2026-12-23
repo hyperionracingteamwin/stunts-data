@@ -675,6 +675,37 @@
       "notes": "V15 adds stylized front/rear Toyota emblems, corrects the two rear light triangles and adds a dynamic third brake light to the spoiler. Three lights verified in ReStunts replay; the automatic shift selects D at 1.037 km/h and P at zero in the tested launch/stop. Native RPM-trigger and gearbox visibility limits remain. Replay: 0–100 km/h 8.30 s, maximum 180.32 km/h. Windows PowerShell install/restore and V14 upgrade tested; CMD launcher checked statically. Cover renders native polygons with artistic shading and approximated type-12 wheels. The V14 archive remains available in the repository.",
       "bitmap": "packs/toyota-rav4-hybrid-exclusive-2017/cover_v15.bmp",
       "cover_version": "2"
+    },
+    {
+      "id": "audi-quattro-s1-pikes-peak-1985",
+      "number": "19",
+      "title": "Audi Sport Quattro S1 Pikes Peak 1985",
+      "subtitle": "AM85 · V35 · Michèle Mouton",
+      "car": "Audi Sport Quattro S1 Pikes Peak (1985)",
+      "description": "A tribute to Michèle Mouton’s 1985 Pikes Peak victory. The V35 Stunts model features the signature rear wing, yellow-and-white livery, revised wheel arches, recessed side intakes with horizontal upper lips, dynamic brake lights and a period-inspired VGA cockpit. Choose the short six-speed hill-climb setup or the optional long sixth gear for circuit use.",
+      "archive": "packs/audi-quattro-s1-pikes-peak-1985/AUDI_MOUTON_V35_HORIZONTAL.zip",
+      "cover": "packs/audi-quattro-s1-pikes-peak-1985/cover.png",
+      "version": "V35",
+      "platform": "Stunts 1.1 VGA · Windows / DOSBox on Windows",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Michèle Mouton",
+        "Pikes Peak 1985",
+        "Group B · Hill climb",
+        "6-speed gearbox",
+        "VGA cockpit"
+      ],
+      "install": "Close Stunts and DOSBox. Extract the complete Audi Quattro AM85 folder into the Stunts game directory. Double-click INSTALL.CMD for the hill-climb setup or INSTALL_CIRCUIT.CMD for the longer sixth gear. UNINSTALL.CMD restores the original resources. The initial AM85BAK backup is retained during supported upgrades; Windows PowerShell required.",
+      "bytes": 752937,
+      "sha256": "7a88c1eb7b1923fe6351838d4d441770d48312ea7e78250d8e164d1622e3fe4f",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "AM85 V35 · NATIVE GAME RENDER / ILLUSTRATED PIKES PEAK · 320 × 200 · VGA",
+      "cover_alt": "Audi Sport Quattro S1 AM85 in white and yellow, native ReStunts render on an illustrated mountain climb.",
+      "notes": "V35 checked on all three native LODs in ReStunts 1.4.1 and with Stunts Pit Wall. All four resources parse successfully. Simulated 0–100 km/h: 3.05 s in both configurations; measured straight-line maximum: 220.6 km/h (hill climb) or 241.1 km/h (long sixth, optional). These are simulation results, not certified historical specifications. Installer PowerShell upgrade and restoration tested; original DOS and Windows CMD launchers not tested here. Cover uses native rendered pixels in a designed VGA landscape. Full DynoLab homologation and The Stung lap are not yet published.",
+      "bitmap": "packs/audi-quattro-s1-pikes-peak-1985/cover.bmp",
+      "cover_version": "1"
     }
   ],
   "replay_collections": [
