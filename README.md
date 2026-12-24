@@ -14,3 +14,5 @@ Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.githu
 10. [MOROCCAN PETIT TAXI — P205](packs/moroccan-petit-taxi/) — six paintjobs, reversible Windows and DOS installation, and VGA artwork.
 11. [BIRONETTA SEXO — SEXO](packs/bironetta-sexo/) — six paintjobs, reversible Windows and DOS installation, and VGA artwork.
 12. [Aptera Solar EV — APTR V69 (1.0 RC)](packs/aptera-solar-ev/) — 8 paintjobs, digital cockpit, DOS/Windows reversible install; runtime verification pending.
+
+20. [Speedozer 128K — DOZR V25](packs/speedozer-128k/) — fictional arcade utility vehicle; reversible installer, ten paintjobs, [native ReStunts report](homologation/reports/HRT_NATIVE_DOZR.html).

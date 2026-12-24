@@ -184,6 +184,25 @@
       "youtubeUrl": "https://youtu.be/v9rhTE8XGSM",
       "thumbnail": "thumbnails/917P_GAME.png",
       "note": "Experimental CAR.RES simulation estimates. The report summary gives 0–100 km/h as 3.63 s; detailed protocol 04 gives 3.65 s. The 101.25 s lap is the reported autonomous TOPSTUNTS benchmark. Thumbnail rendered from the 917P 3SH with a software renderer."
+    },
+    {
+      "code": "DOZR",
+      "name": "Speedozer 128K",
+      "category": "Arcade utility",
+      "date": "2026-12-24",
+      "lapSeconds": 139.75,
+      "maxLapMph": 126.5977,
+      "averageLapMph": 89.2555,
+      "topKph": 203.17,
+      "acceleration100": 6.3,
+      "powerHp": 435,
+      "testsPassed": 6,
+      "testsTotal": 6,
+      "track": "TOPSTNT.TRK",
+      "replay": "DOZTOP.RPL",
+      "reportPath": "reports/HRT_NATIVE_DOZR.html",
+      "thumbnail": "thumbnails/DOZR_GAME.png",
+      "note": "Native ReStunts BB1.1 results, not DynoLab estimates. Observed paved straight top speed; no boosted maximum test. No OWOOT test."
     }
   ]
 }

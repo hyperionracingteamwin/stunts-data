@@ -706,6 +706,37 @@
       "notes": "V35 bodywork unchanged and previously checked in ReStunts 1.4.1 and with Stunts Pit Wall. V36 corrects the yellow steering marker and its 61-position path; the native dashboard diagnostic verified 2,287 frames with no residual marker pixels. Original TOPSTNT replay 1:53.30, zero penalty and identical simulation state before/after. Both short and long gearbox profiles retain all driving parameters. Installer upgrade/restoration tested in PowerShell, original DOS and Windows CMD launchers not tested here. V36 uses an updated version label on the same native-render cover. The Stung video was rendered with V35 before the marker correction.",
       "bitmap": "packs/audi-quattro-s1-pikes-peak-1985/cover_v36.bmp",
       "cover_version": "1"
+    },
+    {
+      "id": "speedozer-128k",
+      "number": "20",
+      "title": "Speedozer 128K",
+      "subtitle": "DOZR · V25 · Arcade Utility",
+      "car": "Speedozer 128K",
+      "description": "A fictional heavy arcade utility vehicle with a distinctive blade, tracked appearance, ten paintjobs, an elevated spacecraft-inspired VGA cockpit, digital speed display and animated controls. Stunts 1.1 uses native wheel contacts; the tracks are a visual model.",
+      "archive": "packs/speedozer-128k/Speedozer_128K_V25_VANILLA.zip",
+      "cover": "packs/speedozer-128k/cover_v25.png",
+      "version": "V25",
+      "platform": "Stunts 1.1 VGA · Windows / DOSBox on Windows",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Arcade utility",
+        "10 paintjobs",
+        "VGA cockpit",
+        "5-speed gearbox"
+      ],
+      "install": "Close Stunts and DOSBox. Extract the Speedozer 128K V25 folder into your Stunts game directory. Double-click INSTALL.CMD; UNINSTALL.CMD removes DOZR resources and restores prior files when backed up. Windows PowerShell required.",
+      "bytes": 1964085,
+      "sha256": "bc91db82ef9412482082439fcf6dc7725e817ec86b9f420b91c4eab6901e78f5",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "DOZR V25 · NATIVE ReSTUNTS SHOWROOM · 320 × 200 · VGA",
+      "cover_alt": "Speedozer 128K in the native ReStunts showroom.",
+      "notes": "Native ReStunts 1.4.1 BB1.1: 0–60 mph 5.95 s, 0–100 km/h 6.30 s, paved straight observed maximum 126.24 mph. TOP STUNTS 2:19.75, automatic and zero penalty. Original DOS executable not tested; visual track model uses conventional native contact points.",
+      "bitmap": "packs/speedozer-128k/cover_v25.bmp",
+      "cover_version": "1",
+      "native_report": "homologation/reports/HRT_NATIVE_DOZR.html"
     }
   ],
   "replay_collections": [
