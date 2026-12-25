@@ -10,6 +10,7 @@ A 1972 Harley-Davidson XR-750-inspired stunt motorcycle celebrating Evel Knievel
 - Close Stunts and ReStunts. Extract the V12 folder inside your existing game directory. Double-click INSTALL.CMD; then use PLAY_MOTO.CMD for the supplied optional Windows 64-bit ReStunts lean/open-cockpit engine, or the normal Stunts launcher for vanilla. UNINSTALL.CMD restores backed-up resources. Original game files are not included. Windows PowerShell required.
 - [Native performance report](../../homologation/reports/HRT_NATIVE_EV75.html).
 - [TOP STUNTS replay](../../homologation/replays/EV75TEST.RPL).
+- [The Stung road test on YouTube](https://youtu.be/iGgiKQc5JIw).
 
 ReStunts BB1.1 at 20 Hz: 0–60 mph 3.25 s, 0–100 km/h 3.35 s, 143.52 mph (230.97 km/h) on a paved straight. TOP STUNTS 2:15.35, manual, zero penalty; no strict OWOOT test. 63/63 previous one-tile-gap jump trials use byte-identical CAR.RES. These are game performance figures, not historic bike specifications.
 

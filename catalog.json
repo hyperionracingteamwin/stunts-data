@@ -767,7 +767,8 @@
       "notes": "ReStunts BB1.1 at 20 Hz: 0–60 mph 3.25 s, 0–100 km/h 3.35 s, 143.52 mph (230.97 km/h) on a paved straight. TOP STUNTS 2:15.35, manual, zero penalty; no strict OWOOT test. 63/63 previous one-tile-gap jump trials use byte-identical CAR.RES. These are game performance figures, not historic bike specifications.",
       "bitmap": "packs/evel-knievel-xr750/cover_v12.bmp",
       "cover_version": "1",
-      "native_report": "homologation/reports/HRT_NATIVE_EV75.html"
+      "native_report": "homologation/reports/HRT_NATIVE_EV75.html",
+      "youtubeUrl": "https://youtu.be/iGgiKQc5JIw"
     }
   ],
   "replay_collections": [
