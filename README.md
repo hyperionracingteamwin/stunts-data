@@ -16,3 +16,5 @@ Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.githu
 12. [Aptera Solar EV — APTR V69 (1.0 RC)](packs/aptera-solar-ev/) — 8 paintjobs, digital cockpit, DOS/Windows reversible install; runtime verification pending.
 
 20. [Speedozer 128K — DOZR V25](packs/speedozer-128k/) — fictional arcade utility vehicle; reversible installer, ten paintjobs, [native ReStunts report](homologation/reports/HRT_NATIVE_DOZR.html).
+
+21. [Evel Knievel Harley-Davidson XR-750 — EV75 V12](packs/evel-knievel-xr750/) — a stunt motorcycle with original VGA artwork, reversible installer, optional visual-lean/open-cockpit engine and [native ReStunts report](homologation/reports/HRT_NATIVE_EV75.html).

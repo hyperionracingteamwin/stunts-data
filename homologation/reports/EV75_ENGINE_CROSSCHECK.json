@@ -1,0 +1,26 @@
+{
+  "EVTEST": {
+    "samples": 730,
+    "patched_sha256": "59b9b59ad4fa6f3f5449decf3fafbe856ac7001724de915025b24e63653deacc",
+    "unpatched_sha256": "59b9b59ad4fa6f3f5449decf3fafbe856ac7001724de915025b24e63653deacc",
+    "bit_identical": true
+  },
+  "EVGAP": {
+    "samples": 324,
+    "patched_sha256": "eae59ccf3097a264fccdc21c4cd8373612ef0ec3d6e91d1d3702a499d5a4013b",
+    "unpatched_sha256": "eae59ccf3097a264fccdc21c4cd8373612ef0ec3d6e91d1d3702a499d5a4013b",
+    "bit_identical": true
+  },
+  "EVLEFT": {
+    "samples": 120,
+    "patched_sha256": "b403ec087c12c4400ed7065ad2926a26c5bc65a1d8602bc142f86c2651e71b89",
+    "unpatched_sha256": "b403ec087c12c4400ed7065ad2926a26c5bc65a1d8602bc142f86c2651e71b89",
+    "bit_identical": true
+  },
+  "EVRIGHT": {
+    "samples": 120,
+    "patched_sha256": "2bcc50019a8dd823509da22ff005ac4ed92b09c759ae86b1f9b4b33a7f965acf",
+    "unpatched_sha256": "2bcc50019a8dd823509da22ff005ac4ed92b09c759ae86b1f9b4b33a7f965acf",
+    "bit_identical": true
+  }
+}

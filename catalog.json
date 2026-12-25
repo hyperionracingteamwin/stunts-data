@@ -737,6 +737,37 @@
       "bitmap": "packs/speedozer-128k/cover_v25.bmp",
       "cover_version": "1",
       "native_report": "homologation/reports/HRT_NATIVE_DOZR.html"
+    },
+    {
+      "id": "evel-knievel-xr750",
+      "number": "21",
+      "title": "Evel Knievel Harley-Davidson XR-750",
+      "subtitle": "EV75 · V12 · Stunt motorcycle",
+      "car": "Evel Knievel Harley-Davidson XR-750",
+      "description": "A 1972 Harley-Davidson XR-750-inspired stunt motorcycle celebrating Evel Knievel, with a star-spangled rider standing on the footpegs, an original American-coloured cape, a detailed 1990s-style VGA cockpit, blue-star gloves and four-speed transmission. The optional supplied ReStunts engine adds steering-proportional visual leaning and an open cockpit; standard Stunts uses an upright motorcycle and an opaque fallback dashboard.",
+      "archive": "packs/evel-knievel-xr750/Evel_Knievel_XR750_V12_Gants_Etoiles.zip",
+      "cover": "packs/evel-knievel-xr750/cover_v12.png",
+      "version": "V12",
+      "platform": "Stunts 1.1 VGA · optional Windows 64-bit ReStunts lean patch",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Stunt motorcycle",
+        "4-speed gearbox",
+        "VGA cockpit",
+        "Optional visual lean"
+      ],
+      "install": "Close Stunts and ReStunts. Extract the V12 folder inside your existing game directory. Double-click INSTALL.CMD; then use PLAY_MOTO.CMD for the supplied optional Windows 64-bit ReStunts lean/open-cockpit engine, or the normal Stunts launcher for vanilla. UNINSTALL.CMD restores backed-up resources. Original game files are not included. Windows PowerShell required.",
+      "bytes": 8517323,
+      "sha256": "432b4375fd92f5f759a8327d9423af7097b788a4a86eeada1bc744b85e1e6e3c",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "EV75 V12 · NATIVE ReSTUNTS SHOWROOM · 320 × 200 · VGA",
+      "cover_alt": "Evel Knievel XR-750 V12 in the native ReStunts showroom.",
+      "notes": "ReStunts BB1.1 at 20 Hz: 0–60 mph 3.25 s, 0–100 km/h 3.35 s, 143.52 mph (230.97 km/h) on a paved straight. TOP STUNTS 2:15.35, manual, zero penalty; no strict OWOOT test. 63/63 previous one-tile-gap jump trials use byte-identical CAR.RES. These are game performance figures, not historic bike specifications.",
+      "bitmap": "packs/evel-knievel-xr750/cover_v12.bmp",
+      "cover_version": "1",
+      "native_report": "homologation/reports/HRT_NATIVE_EV75.html"
     }
   ],
   "replay_collections": [

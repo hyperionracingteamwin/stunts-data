@@ -203,6 +203,26 @@
       "reportPath": "reports/HRT_NATIVE_DOZR.html",
       "thumbnail": "thumbnails/DOZR_GAME.png",
       "note": "Native ReStunts BB1.1 results, not DynoLab estimates. Observed paved straight top speed; no boosted maximum test. No OWOOT test."
+    },
+    {
+      "code": "EV75",
+      "name": "Evel Knievel Harley-Davidson XR-750",
+      "category": "Stunt motorcycle",
+      "date": "2026-12-25",
+      "lapSeconds": 135.35,
+      "maxLapMph": 142.23,
+      "averageLapMph": 92.93,
+      "topKph": 230.97,
+      "acceleration100": 3.35,
+      "powerHp": 254,
+      "testsPassed": 6,
+      "testsTotal": 6,
+      "track": "TOPSTNT.TRK",
+      "replay": "EV75TEST.RPL",
+      "replayPath": "replays/EV75TEST.RPL",
+      "reportPath": "reports/HRT_NATIVE_EV75.html",
+      "thumbnail": "thumbnails/EV75_GAME.png",
+      "note": "Native ReStunts BB1.1 results, 20 Hz; automatic on the performance straight, manual TOP STUNTS hot lap with zero penalty. No strict OWOOT test, no original DOS executable test. 63/63 previous gap trials are inherited only because CAR.RES is unchanged. Estimated game power is not a real-world claim."
     }
   ]
 }
