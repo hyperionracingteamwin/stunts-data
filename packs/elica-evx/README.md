@@ -17,6 +17,12 @@ Independent native ReStunts bench at 20 Hz: 0–60 mph 3.95 s, 0–100 km/h 4.10
 
 The EVX is a fictional racing derivative. Historical Eliica record and circuit editions are separate, unpublished versions. The native format uses four physical wheel contacts; the dedicated optional engine supports a distinct steering model. No guaranteed competition eligibility is implied.
 
-## VGA geometry
+## Native VGA gallery
 
-![Elica EVX V5 native 3SH geometry rendered in VGA palette](cover_v5.png)
+![Native showroom](ELZK_SHOWROOM.png)
+
+![On track — native chase view](ELZK_GAME.png)
+
+![First-person cockpit — live speed and steering](ELZK_COCKPIT.png)
+
+![Normalized native 3SH geometry rendered in VGA palette](ELZK_VGA.png)
