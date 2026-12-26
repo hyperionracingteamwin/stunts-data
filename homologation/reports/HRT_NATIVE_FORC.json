@@ -342,5 +342,15 @@
     "PG tests are observations only, not proof PG can never trigger.",
     "Flat peak from clean available 1.75 km straight; not theoretical infinite road.",
     "The freestyle lap has all-four-grass ticks and is not OWOOT."
-  ]
+  ],
+  "visual_revision": {
+    "version": "V29",
+    "date": "2026-12-26",
+    "sha256_3sh": "d33ef3f907d30d00c2a50dc4c2b235b66e521343d8631100476045597ce469aa",
+    "method": "Paired parent-child rear lamp ordering and equal outward masks; 32 native showroom angles per version",
+    "rear_dual_cluster_v28": "1/13",
+    "rear_dual_cluster_v29": "13/13",
+    "native_FORCTOP_BNI_identical": true,
+    "qa_path": "../../packs/forcair-armed-force/FORC_V29_NATIVE_LAMP_QA.json"
+  }
 }

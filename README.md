@@ -23,4 +23,4 @@ Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.githu
 
 23. [Batmobile 1989 — BAT9 V19](packs/batmobile-1989/) — cinematic tribute with VGA cockpit, five-speed transmission, reversible installer and [native performance report](homologation/reports/HRT_NATIVE_BAT9.html), [The Stung test](https://youtu.be/18sSAQ6yNto).
 
-24. [Forcair / Armed Force — FORC V28](packs/forcair-armed-force/) — sci-fi animated-series tribute, reversible installers, optional dedicated HUD engine and [native performance report](homologation/reports/HRT_NATIVE_FORC.html), [The Stung test](https://youtu.be/Kq_r4_ZmxvA).
+24. [Forcair / Armed Force — FORC V29](packs/forcair-armed-force/) — sci-fi animated-series tribute, reversible installers, optional dedicated HUD engine and [native performance report](homologation/reports/HRT_NATIVE_FORC.html), [The Stung test](https://youtu.be/Kq_r4_ZmxvA).

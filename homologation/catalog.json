@@ -288,7 +288,7 @@
       "reportPath": "reports/HRT_NATIVE_FORC.html",
       "thumbnail": "thumbnails/FORC_VGA.png",
       "source": "native",
-      "note": "Native ReStunts V28 diagnostics and freestyle demo, 2:10.70, zero penalty, non-OWOOT. Separate strict OWOOT 2:40.55 zero penalty. Identical native physics for HUD and Vanilla. Flat 206.03 km/h.",
+      "note": "Native ReStunts V28 diagnostics and freestyle demo, 2:10.70, zero penalty, non-OWOOT. Separate strict OWOOT 2:40.55 zero penalty. Identical native physics for HUD and Vanilla. Flat 206.03 km/h. V29 visual correction: both rear stop lamps remain visible together at all 13 rear-sector angles in a native 32-angle showroom sweep; FORCTOP physics trace is byte-identical to V28.",
       "youtubeUrl": "https://youtu.be/Kq_r4_ZmxvA"
     }
   ]
