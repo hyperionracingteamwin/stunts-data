@@ -1,0 +1,292 @@
+{
+  "model": "ELICA EVX V5",
+  "car_id": "ELZK",
+  "protocol": "ReStunts BB1.1 VGA, native 20 Hz, automatic, player alone, flat paved launch; 5 units/foot and 64 position subunits/world unit. Timing to first observed threshold, no interpolation. Diagnostic runs are partial, not competition laps. PG-off tests separate from special ramps.",
+  "flat": {
+    "zero60mph": {
+      "tick": 79,
+      "s": 3.95,
+      "mph": 60.66015625,
+      "kmh": 97.62305850000001,
+      "distance_m": 53.7067125
+    },
+    "zero100kmh": {
+      "tick": 82,
+      "s": 4.1,
+      "mph": 62.8515625,
+      "kmh": 101.14978500000001,
+      "distance_m": 57.82818
+    },
+    "zero100mph": {
+      "tick": 137,
+      "s": 6.85,
+      "mph": 100.13671875,
+      "kmh": 161.1544275,
+      "distance_m": 158.878905
+    },
+    "half_mile": {
+      "tick": 344,
+      "s": 17.2,
+      "mph": 166.58984375,
+      "kmh": 268.1003655,
+      "distance_m": 807.7133325
+    },
+    "maximum": {
+      "t": 29.2,
+      "xyz": [
+        690432,
+        512,
+        1921313
+      ],
+      "mph": 183.421875,
+      "kmh": 295.188894,
+      "rev": 183.4609375,
+      "crash": 0,
+      "surface": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "rpm": 6091
+    },
+    "final_clean_tick": 584,
+    "distance_m": 1749.2310075,
+    "bni_sha256": "37e332225d6c5da99a63f9058aab961e2bd83136165a10e6be30fa37098f8544",
+    "bni_6ws_identical": true,
+    "repeat_identical": true,
+    "flat_pg_disabled": true
+  },
+  "brake": {
+    "brake_native": 512,
+    "start_tick": 82,
+    "start_kmh": 101.14978500000001,
+    "stop_tick": 114,
+    "stop_s": 1.6,
+    "distance_centre_m": 18.67662,
+    "distance_speed_integral_m": 21.72719175,
+    "bni_sha256": "0930df1bbfa7a65bd681d746b22a9167600624a7a43b2f532ee9c1df6d4606e1",
+    "repeat_identical": true,
+    "bni_6ws_identical": true,
+    "grass_ticks": 0
+  },
+  "pg": [
+    {
+      "name": "ZKPG10",
+      "ticks": 559,
+      "peak_on": {
+        "t": 27.8,
+        "xyz": [
+          690432,
+          549,
+          1910320
+        ],
+        "mph": 229.94921875,
+        "kmh": 370.06739550000003,
+        "rev": 227.03515625,
+        "crash": 0,
+        "surface": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rpm": 7538
+      },
+      "peak_off_same_inputs": {
+        "t": 24.25,
+        "xyz": [
+          690432,
+          897,
+          1481445
+        ],
+        "mph": 198.6640625,
+        "kmh": 319.718817,
+        "rev": 198.625,
+        "crash": 0,
+        "surface": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rpm": 6594
+      },
+      "first_divergence_s": 21.25,
+      "on_bni_sha256": "429b982e4baef4c4e0308e6805f288b2a0dc0334eb2bd010b0cac3e188e53b87",
+      "off_bni_sha256": "97c538bb82b62faf820edea11bd425e5e389d5390ddb93cf28cc4864828285fc",
+      "repeat_identical": true,
+      "bni_6ws_identical": true,
+      "grass_ticks": 0
+    },
+    {
+      "name": "ZKPG14",
+      "ticks": 511,
+      "peak_on": {
+        "t": 24.05,
+        "xyz": [
+          690432,
+          542,
+          1606806
+        ],
+        "mph": 230.015625,
+        "kmh": 370.17426600000005,
+        "rev": 227.1015625,
+        "crash": 0,
+        "surface": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rpm": 7540
+      },
+      "peak_off_same_inputs": {
+        "t": 20.95,
+        "xyz": [
+          690432,
+          671,
+          1208410
+        ],
+        "mph": 193.81640625,
+        "kmh": 311.91727050000003,
+        "rev": 193.8046875,
+        "crash": 0,
+        "surface": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rpm": 6434
+      },
+      "first_divergence_s": 18.0,
+      "on_bni_sha256": "31211169db907053c22359b5fc1a4b29417c7ccc22a35302ff454105e2d7d367",
+      "off_bni_sha256": "492804e75f9cb0218779d69b4929a12098f4a27056791223f15eb0e6f523a567",
+      "repeat_identical": true,
+      "bni_6ws_identical": true,
+      "grass_ticks": 0
+    },
+    {
+      "name": "ZKPG18",
+      "ticks": 426,
+      "peak_on": {
+        "t": 19.8,
+        "xyz": [
+          690432,
+          549,
+          1169335
+        ],
+        "mph": 229.96484375,
+        "kmh": 370.09254150000004,
+        "rev": 227.05078125,
+        "crash": 0,
+        "surface": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rpm": 7538
+      },
+      "peak_off_same_inputs": {
+        "t": 17.75,
+        "xyz": [
+          690432,
+          549,
+          955016
+        ],
+        "mph": 190.63671875,
+        "kmh": 306.80005950000003,
+        "rev": 190.6328125,
+        "crash": 0,
+        "surface": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rpm": 6329
+      },
+      "first_divergence_s": 17.75,
+      "on_bni_sha256": "de16df2740687b77aee5f3365b106f56b8ba55cfc3e02a24bb22303e526e4258",
+      "off_bni_sha256": "167faf34b2381c6de0409130e50ee57c8abb45ddb798eae27fc809510717eb75",
+      "repeat_identical": true,
+      "bni_6ws_identical": true,
+      "grass_ticks": 0
+    },
+    {
+      "name": "ZKPG22",
+      "ticks": 566,
+      "peak_on": {
+        "t": 27.15,
+        "xyz": [
+          690432,
+          557,
+          1806617
+        ],
+        "mph": 229.88671875,
+        "kmh": 369.9668115,
+        "rev": 226.97265625,
+        "crash": 0,
+        "surface": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rpm": 7536
+      },
+      "peak_off_same_inputs": {
+        "t": 26.9,
+        "xyz": [
+          690432,
+          557,
+          1777540
+        ],
+        "mph": 188.015625,
+        "kmh": 302.581818,
+        "rev": 188.01171875,
+        "crash": 0,
+        "surface": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rpm": 6242
+      },
+      "first_divergence_s": 26.7,
+      "on_bni_sha256": "6771f047aaaf4b136a5e4b023cfc752571bead0916ac4e41eeb855609c10b17d",
+      "off_bni_sha256": "07452168ff4f0e48807739c2f53258a2d9fbd9002e8fd937273945691e50c053",
+      "repeat_identical": true,
+      "bni_6ws_identical": true,
+      "grass_ticks": 0
+    }
+  ],
+  "parameters": {
+    "grip": 1024,
+    "brake": 512,
+    "mass": 15,
+    "drag": 37,
+    "ratio": 8500,
+    "rpm_limiter": 7360
+  },
+  "frozen_SIMD": "5f2a202a0152076a46b3f516bf8c5b7688547f1ab7c0fdbbecba45ab32030bad",
+  "file_hashes": {
+    "STDBELZK.VSH": "14b9be6df275ada43a5e0987b14800e9f6c756f70b479a6ec2dbac135507eaa3",
+    "CARELZK.RES": "0240068e93f480003ada5e837b708b4bc3aaee929d759bb062f5584de955bc86",
+    "STDAELZK.VSH": "64c309a046772d96de53f48db37649abe405e6afd9022137d275dbfa8f39dbd5",
+    "STELZK.3SH": "78c4825b399d6b04e3d68bd78530a10167571b8297e06bf3f59c20819b893aae"
+  },
+  "native_binary_sha256": "a63106b4bd0fde4a8a859656fb34af771ab36ef9f393cc9902b4cf935c732464",
+  "version": 5,
+  "params_verified": {
+    "mass": 15,
+    "brake": 512,
+    "rpm_limiter": 7360,
+    "ratio": 8500,
+    "drag": 37,
+    "grip": 1024
+  }
+}

@@ -224,6 +224,26 @@
       "thumbnail": "thumbnails/EV75_GAME.png",
       "note": "Native ReStunts BB1.1 results, 20 Hz; automatic on the performance straight, manual TOP STUNTS hot lap with zero penalty. No strict OWOOT test, no original DOS executable test. 63/63 previous gap trials are inherited only because CAR.RES is unchanged. Estimated game power is not a real-world claim.",
       "youtubeUrl": "https://youtu.be/iGgiKQc5JIw"
+    },
+    {
+      "code": "ELZK",
+      "name": "Elica EVX",
+      "category": "Electric Unlimited Prototype",
+      "date": "2026-12-26",
+      "lapSeconds": null,
+      "maxLapMph": null,
+      "averageLapMph": null,
+      "topKph": 295.19,
+      "acceleration100": 4.1,
+      "powerHp": null,
+      "testsPassed": 6,
+      "testsTotal": 6,
+      "track": "Native flat and ramp diagnostic tracks",
+      "replay": "",
+      "reportPath": "reports/HRT_NATIVE_ELZK.html",
+      "thumbnail": "thumbnails/ELZK_VGA.png",
+      "source": "native",
+      "note": "Independent native ReStunts V5 tests: flat 295.19 km/h; separate Power Gear diagnostic 370.17 km/h, tests consisted of one flat, one braking and four ramp comparisons. No full-lap time in this release record."
     }
   ]
 }

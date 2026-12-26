@@ -18,3 +18,5 @@ Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.githu
 20. [Speedozer 128K — DOZR V25](packs/speedozer-128k/) — fictional arcade utility vehicle; reversible installer, ten paintjobs, [native ReStunts report](homologation/reports/HRT_NATIVE_DOZR.html).
 
 21. [Evel Knievel Harley-Davidson XR-750 — EV75 V12](packs/evel-knievel-xr750/) — a stunt motorcycle with original VGA artwork, reversible installer, optional visual-lean/open-cockpit engine and [native ReStunts report](homologation/reports/HRT_NATIVE_EV75.html) and [The Stung road test](https://youtu.be/iGgiKQc5JIw).
+
+22. [Elica EVX — ELZK V5](packs/elica-evx/) — fictional eight-wheel electric racing prototype, eleven liveries, optional dedicated 6WS engine, [native performance report](homologation/reports/HRT_NATIVE_ELZK.html).
