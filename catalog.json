@@ -833,7 +833,8 @@
       "bitmap": "packs/batmobile-1989/cover_v19.bmp",
       "cover_version": "1",
       "native_report": "homologation/reports/HRT_NATIVE_BAT9.html",
-      "native_replay": "homologation/replays/STG-BAT9.RPL"
+      "native_replay": "homologation/replays/STG-BAT9.RPL",
+      "youtubeUrl": "https://youtu.be/18sSAQ6yNto"
     }
   ],
   "replay_collections": [

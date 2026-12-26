@@ -7,6 +7,7 @@ A Stunts tribute to the unmistakable 1989 Batmobile, with a sculpted long-nose b
 - [Download V19](Batmobile_1989_V19.zip) · SHA-256 `db4517d11603698f0cb4b54b032f842e6f18a93432a62a144fab76737561fe8c`
 - [Native performance report](../../homologation/reports/HRT_NATIVE_BAT9.html)
 - [Exact TOP STUNTS replay](../../homologation/replays/STG-BAT9.RPL) — 2:11.35, manual, zero penalties. OWOOT disabled.
+- [The Stung road test on YouTube](https://youtu.be/18sSAQ6yNto) — availability may vary by region.
 
 ## Installation
 

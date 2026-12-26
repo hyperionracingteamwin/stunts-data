@@ -21,4 +21,4 @@ Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.githu
 
 22. [Elica EVX — ELZK V5](packs/elica-evx/) — fictional eight-wheel electric racing prototype, eleven liveries, optional dedicated 6WS engine, [native performance report](homologation/reports/HRT_NATIVE_ELZK.html), [The Stung test](https://youtu.be/24PUcuoBfgU).
 
-23. [Batmobile 1989 — BAT9 V19](packs/batmobile-1989/) — cinematic tribute with VGA cockpit, five-speed transmission, reversible installer and [native performance report](homologation/reports/HRT_NATIVE_BAT9.html).
+23. [Batmobile 1989 — BAT9 V19](packs/batmobile-1989/) — cinematic tribute with VGA cockpit, five-speed transmission, reversible installer and [native performance report](homologation/reports/HRT_NATIVE_BAT9.html), [The Stung test](https://youtu.be/18sSAQ6yNto).
