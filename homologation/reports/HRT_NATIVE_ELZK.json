@@ -287,7 +287,13 @@
     "rpm_limiter": 7360,
     "ratio": 8500,
     "drag": 37,
-    "grip": 1024
+    "grip": 1024,
+    "gears": 1,
+    "peak_raw_torque": 144,
+    "peak_raw_torque_rpm_range": [
+      2688,
+      2815
+    ]
   },
   "top_stunts": {
     "track": "TOPSTNT",
@@ -302,6 +308,8 @@
     "max_mph": 179.0546875,
     "mean_sampled_mph": 124.12679303278688,
     "bni_sha256": "6a659889da8df48938e40d3ba4dc5be38c876e8cb1c95c6031022e175a80780c",
-    "independent_native_validation": true
+    "independent_native_validation": true,
+    "youtube_url": "https://youtu.be/24PUcuoBfgU",
+    "telemetry_csv": "../replays/ELZKV5_native_telemetry.csv"
   }
 }

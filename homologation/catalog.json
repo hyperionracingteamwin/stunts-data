@@ -244,7 +244,8 @@
       "thumbnail": "thumbnails/ELZK_VGA.png",
       "source": "native",
       "note": "Independent native ReStunts V5 tests and a completed 1:37.60 TOP STUNTS demo lap, manual, 20 Hz, zero penalties. Strict OWOOT not tested. Flat 295.19 km/h; separate ramp-assisted Power Gear 370.17 km/h. Six diagnostic bench sequences.",
-      "replayPath": "replays/ELZKV5.RPL"
+      "replayPath": "replays/ELZKV5.RPL",
+      "youtubeUrl": "https://youtu.be/24PUcuoBfgU"
     }
   ]
 }

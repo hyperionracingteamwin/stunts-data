@@ -800,7 +800,8 @@
       "cover_version": "2",
       "native_report": "homologation/reports/HRT_NATIVE_ELZK.html",
       "bitmap": "packs/elica-evx/cover_v5.bmp",
-      "native_replay": "homologation/replays/ELZKV5.RPL"
+      "native_replay": "homologation/replays/ELZKV5.RPL",
+      "youtubeUrl": "https://youtu.be/24PUcuoBfgU"
     }
   ],
   "replay_collections": [

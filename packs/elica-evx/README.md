@@ -7,6 +7,7 @@ A fictional eight-wheel electric racing prototype inspired by the Japanese Eliic
 - [Download V5](Elika_EVX_V5.zip) · SHA-256 `567997f7bd8b12d3d25f1f961fd9350d6cfcf6a4805da581ebaa27bd4aade55e`
 - [Native performance report](../../homologation/reports/HRT_NATIVE_ELZK.html)
 - [Exact TOP STUNTS replay](../../homologation/replays/ELZKV5.RPL) — 1:37.60, manual, zero penalties; strict OWOOT not tested.
+- [The Stung road test on YouTube](https://youtu.be/24PUcuoBfgU).
 
 ## Installation
 
