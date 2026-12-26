@@ -6,6 +6,7 @@ A fictional eight-wheel electric racing prototype inspired by the Japanese Eliic
 
 - [Download V5](Elika_EVX_V5.zip) · SHA-256 `567997f7bd8b12d3d25f1f961fd9350d6cfcf6a4805da581ebaa27bd4aade55e`
 - [Native performance report](../../homologation/reports/HRT_NATIVE_ELZK.html)
+- [Exact TOP STUNTS replay](../../homologation/replays/ELZKV5.RPL) — 1:37.60, manual, zero penalties; strict OWOOT not tested.
 
 ## Installation
 
@@ -13,7 +14,7 @@ Close Stunts and ReStunts. Extract the V5 folder inside your existing game direc
 
 ## Native test
 
-Independent native ReStunts bench at 20 Hz: 0–60 mph 3.95 s, 0–100 km/h 4.10 s, 183.42 mph (295.19 km/h) flat, separate ramp-assisted native Power Gear sample 230.02 mph (370.17 km/h). Brake from 101.15 km/h to rest in 1.60 s, 18.68 m game-centre displacement. Diagnostic figures for the fictional EVX, not historical Eliica specifications or a universal speed limiter.
+Independent native ReStunts bench at 20 Hz: 0–60 mph 3.95 s, 0–100 km/h 4.10 s, 183.42 mph (295.19 km/h) flat, separate ramp-assisted native Power Gear sample 230.02 mph (370.17 km/h). Brake from 101.15 km/h to rest in 1.60 s, 18.68 m game-centre displacement. Diagnostic figures for the fictional EVX, not historical Eliica specifications or a universal speed limiter. TOP STUNTS: 1:37.60, manual, zero penalties; strict OWOOT not tested.
 
 The EVX is a fictional racing derivative. Historical Eliica record and circuit editions are separate, unpublished versions. The native format uses four physical wheel contacts; the dedicated optional engine supports a distinct steering model. No guaranteed competition eligibility is implied.
 

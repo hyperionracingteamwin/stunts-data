@@ -160,7 +160,7 @@
         ],
         "rpm": 6434
       },
-      "first_divergence_s": 18.0,
+      "first_divergence_s": 18,
       "on_bni_sha256": "31211169db907053c22359b5fc1a4b29417c7ccc22a35302ff454105e2d7d367",
       "off_bni_sha256": "492804e75f9cb0218779d69b4929a12098f4a27056791223f15eb0e6f523a567",
       "repeat_identical": true,
@@ -288,5 +288,20 @@
     "ratio": 8500,
     "drag": 37,
     "grip": 1024
+  },
+  "top_stunts": {
+    "track": "TOPSTNT",
+    "replay": "ELZKV5.RPL",
+    "replay_sha256": "f9d4795091a08546a428f0475db5eff9539dbf1f23ae0c017e7f286cd261d480",
+    "time_s": 97.6,
+    "time_ticks": 1952,
+    "total_rpl_ticks": 1972,
+    "transmission": "manual",
+    "penalty": 0,
+    "strict_owoot_tested": false,
+    "max_mph": 179.0546875,
+    "mean_sampled_mph": 124.12679303278688,
+    "bni_sha256": "6a659889da8df48938e40d3ba4dc5be38c876e8cb1c95c6031022e175a80780c",
+    "independent_native_validation": true
   }
 }

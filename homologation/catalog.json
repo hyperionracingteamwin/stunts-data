@@ -230,20 +230,21 @@
       "name": "Elica EVX",
       "category": "Electric Unlimited Prototype",
       "date": "2026-12-26",
-      "lapSeconds": null,
-      "maxLapMph": null,
-      "averageLapMph": null,
+      "lapSeconds": 97.6,
+      "maxLapMph": 179.0546875,
+      "averageLapMph": 124.1268,
       "topKph": 295.19,
       "acceleration100": 4.1,
       "powerHp": null,
       "testsPassed": 6,
       "testsTotal": 6,
-      "track": "Native flat and ramp diagnostic tracks",
-      "replay": "",
+      "track": "TOPSTNT.TRK",
+      "replay": "ELZKV5.RPL",
       "reportPath": "reports/HRT_NATIVE_ELZK.html",
       "thumbnail": "thumbnails/ELZK_VGA.png",
       "source": "native",
-      "note": "Independent native ReStunts V5 tests: flat 295.19 km/h; separate Power Gear diagnostic 370.17 km/h, tests consisted of one flat, one braking and four ramp comparisons. No full-lap time in this release record."
+      "note": "Independent native ReStunts V5 tests and a completed 1:37.60 TOP STUNTS demo lap, manual, 20 Hz, zero penalties. Strict OWOOT not tested. Flat 295.19 km/h; separate ramp-assisted Power Gear 370.17 km/h. Six diagnostic bench sequences.",
+      "replayPath": "replays/ELZKV5.RPL"
     }
   ]
 }
