@@ -268,6 +268,28 @@
       "source": "native",
       "note": "Independent native ReStunts V19 diagnostic tests and completed AI-driven TOP STUNTS demo lap, 2:11.35, manual, zero penalty; OWOOT disabled, not certified. Flat 239.02 km/h; ramp-assisted Power Gear 394.29 km/h. Six diagnostic sequences: flat, braking and four ramps.",
       "youtubeUrl": "https://youtu.be/18sSAQ6yNto"
+    },
+    {
+      "code": "FORC",
+      "name": "Forcair / Armed Force",
+      "category": "Sci-fi heavy utility",
+      "date": "2026-12-26",
+      "lapSeconds": 130.7,
+      "maxLapMph": 128.03125,
+      "averageLapMph": 89.24491619644223,
+      "topKph": 206.03375100000002,
+      "acceleration100": 5.55,
+      "powerHp": null,
+      "testsPassed": 17,
+      "testsTotal": 17,
+      "track": "TOPSTNT.TRK",
+      "replay": "FORCTOP.RPL",
+      "replayPath": "replays/FORCTOP.RPL",
+      "reportPath": "reports/HRT_NATIVE_FORC.html",
+      "thumbnail": "thumbnails/FORC_VGA.png",
+      "source": "native",
+      "note": "Native ReStunts V28 diagnostics and freestyle demo, 2:10.70, zero penalty, non-OWOOT. Separate strict OWOOT 2:40.55 zero penalty. Identical native physics for HUD and Vanilla. Flat 206.03 km/h.",
+      "youtubeUrl": "https://youtu.be/Kq_r4_ZmxvA"
     }
   ]
 }

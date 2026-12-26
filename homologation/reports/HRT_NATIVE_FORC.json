@@ -1,0 +1,346 @@
+{
+  "model": "Forcair / Armed Force",
+  "version": "V28",
+  "code": "FORC",
+  "test_date": "2026-12-26",
+  "engine": "ReStunts BB1.1 native genghost and repldump, 20 Hz",
+  "native_parameters": {
+    "grip": 230,
+    "gears": 5,
+    "mass_raw": 52,
+    "drag_raw": 230,
+    "idle_rpm": 750,
+    "shift_down_rpm": 3800,
+    "shift_up_rpm": 6800,
+    "limiter_rpm": 7000,
+    "torque_peak": 78,
+    "torque_peak_rpm": [
+      4608,
+      4736,
+      4864
+    ],
+    "gear_ratios_raw": [
+      46014,
+      31600,
+      21240,
+      15900,
+      14000
+    ]
+  },
+  "bench": {
+    "flat": {
+      "zero60mph": 5.25,
+      "zero100kmh": 5.55,
+      "zero100mph": 13.5,
+      "quarter_mile": 13.6,
+      "half_mile": 21.65,
+      "vmax_mph": 128.0234375,
+      "vmax_kmh": 206.03375100000002,
+      "clean_distance_m": 1751.24364,
+      "native_ticks": 766,
+      "repeat_sha256": "4f802b0e4a3cc800007577eb9e944b2036c241d8cd1e11a909ebb48118be04f7",
+      "at_vmax_ticks": 2
+    },
+    "brakes": [
+      {
+        "entry_mph": 62.265625,
+        "entry_kmh": 100.20681,
+        "stop_s": 3.4,
+        "stop_distance_m": 46.16577,
+        "clean": true
+      },
+      {
+        "entry_mph": 100.0234375,
+        "entry_kmh": 160.97211900000002,
+        "stop_s": 5.2,
+        "stop_distance_m": 111.0719775,
+        "clean": true
+      }
+    ],
+    "turns": [
+      {
+        "entry_mph": 79.81640625,
+        "target_mph": 80,
+        "side": 4,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 3,
+        "exceed_ticks": 3,
+        "peak_demand": 570,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 11.953125,
+        "exit_mph": 78.2734375,
+        "crash": false
+      },
+      {
+        "entry_mph": 79.81640625,
+        "target_mph": 80,
+        "side": 8,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 3,
+        "exceed_ticks": 3,
+        "peak_demand": 570,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 13.0078125,
+        "exit_mph": 78.2890625,
+        "crash": false
+      },
+      {
+        "entry_mph": 89.91015625,
+        "target_mph": 90,
+        "side": 4,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 5,
+        "exceed_ticks": 5,
+        "peak_demand": 708,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 11.25,
+        "exit_mph": 87.62109375,
+        "crash": false
+      },
+      {
+        "entry_mph": 89.91015625,
+        "target_mph": 90,
+        "side": 8,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 5,
+        "exceed_ticks": 5,
+        "peak_demand": 708,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 13.359375,
+        "exit_mph": 87.65234375,
+        "crash": false
+      },
+      {
+        "entry_mph": 99.8359375,
+        "target_mph": 100,
+        "side": 4,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 2,
+        "exceed_ticks": 2,
+        "peak_demand": 588,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 10.8984375,
+        "exit_mph": 97.51953125,
+        "crash": false
+      },
+      {
+        "entry_mph": 99.8359375,
+        "target_mph": 100,
+        "side": 8,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 2,
+        "exceed_ticks": 2,
+        "peak_demand": 588,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 13.359375,
+        "exit_mph": 97.52734375,
+        "crash": false
+      },
+      {
+        "entry_mph": 109.97265625,
+        "target_mph": 110,
+        "side": 4,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 5,
+        "exceed_ticks": 5,
+        "peak_demand": 700,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 8.7890625,
+        "exit_mph": 106.7734375,
+        "crash": false
+      },
+      {
+        "entry_mph": 109.97265625,
+        "target_mph": 110,
+        "side": 8,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 5,
+        "exceed_ticks": 5,
+        "peak_demand": 700,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 12.65625,
+        "exit_mph": 106.796875,
+        "crash": false
+      },
+      {
+        "entry_mph": 119.91796875,
+        "target_mph": 120,
+        "side": 4,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 5,
+        "exceed_ticks": 5,
+        "peak_demand": 840,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 9.4921875,
+        "exit_mph": 116.046875,
+        "crash": false
+      },
+      {
+        "entry_mph": 119.91796875,
+        "target_mph": 120,
+        "side": 8,
+        "asphalt_ticks": 12,
+        "sliding_ticks": 5,
+        "exceed_ticks": 5,
+        "peak_demand": 840,
+        "min_available": 460,
+        "peak_slip_raw": 0,
+        "yaw_change_deg": 12.65625,
+        "exit_mph": 116.0703125,
+        "crash": false
+      }
+    ],
+    "pg": [
+      {
+        "replay": "FPG22",
+        "max_mph": 101.23828125,
+        "peak_without_pg": 101.23828125,
+        "ticks": 288,
+        "clean_ticks": 288,
+        "penalty": 0,
+        "no_grass_or_crash": true
+      },
+      {
+        "replay": "FPG18",
+        "max_mph": 112.98828125,
+        "peak_without_pg": 112.98828125,
+        "ticks": 380,
+        "clean_ticks": 380,
+        "penalty": 0,
+        "no_grass_or_crash": true
+      },
+      {
+        "replay": "FPG14",
+        "max_mph": 121.72265625,
+        "peak_without_pg": 121.72265625,
+        "ticks": 467,
+        "clean_ticks": 467,
+        "penalty": 0,
+        "no_grass_or_crash": true
+      },
+      {
+        "replay": "FPG10",
+        "max_mph": 125.734375,
+        "peak_without_pg": 125.734375,
+        "ticks": 551,
+        "clean_ticks": 551,
+        "penalty": 0,
+        "no_grass_or_crash": true
+      }
+    ],
+    "track_sha256": "e98e242b2c520df307b36fc6fe3ddeadf177f696b1d28317b7a81f15e7d8030a",
+    "physics_sha256": "27a96139418b8e3d6c711c4f37de80b4e88f172ac289a07a380c0183988d1d13"
+  },
+  "fastest_demo": {
+    "replay": "FORCTOP.RPL",
+    "bni": "FORCTOP.BNI",
+    "telemetry": "FORCTOP.csv",
+    "finished": true,
+    "finish_ticks": 2614,
+    "recorded_frames": 2634,
+    "total_seconds": 130.7,
+    "penalty_s": 0,
+    "owoot": false,
+    "mean_mph": 89.24491619644223,
+    "max_mph": 128.03125,
+    "grass_ticks": 61,
+    "all_four_grass_ticks": 35,
+    "grass_tick_distribution": {
+      "0": 2553,
+      "1": 8,
+      "2": 15,
+      "3": 3,
+      "4": 35
+    },
+    "search_evaluations": 12134,
+    "strategy": "legacy",
+    "seed": 1,
+    "sha256_rpl": "f33c733cfed2246b592b2387d74efed93bdc33df26c426cbfce0a247cb90f1ac",
+    "sha256_bni": "a32b6efbe7e5cd1c7333ce12e4fe2d01bdd10440b81daa176c1d657989e8a72d",
+    "vanilla_bni_identical": true,
+    "youtube_url": "https://youtu.be/Kq_r4_ZmxvA"
+  },
+  "strict_owoot": {
+    "replay": "FORCSAFE.RPL",
+    "bni": "FORCSAFE.BNI",
+    "telemetry": "FORCSAFE.csv",
+    "finished": true,
+    "finish_ticks": 3211,
+    "recorded_frames": 3231,
+    "total_seconds": 160.55,
+    "penalty_s": 0,
+    "owoot": true,
+    "mean_mph": 76.27212852304578,
+    "max_mph": 119.74609375,
+    "grass_ticks": 2,
+    "all_four_grass_ticks": 0,
+    "grass_tick_distribution": {
+      "0": 3209,
+      "1": 2
+    },
+    "search_evaluations": 5060,
+    "strategy": "state",
+    "seed": 1,
+    "sha256_rpl": "b96b973fd82eed56db960c9faaed573e1d5a0a865fa20afd37e6a3e8e777fc23",
+    "sha256_bni": "7fe49afaa6edfb9eb925812a5b71ee2e43af76bf24a9bdeae0e3eda0d3f290ea",
+    "vanilla_bni_identical": true
+  },
+  "historical_rank": {
+    "position": 12,
+    "total": 21,
+    "disclaimer": "THE_STUNG_TOPSTUNTS_ranked_2026-12-26.csv; mixed historical demo/benchmark protocols, not a competition ranking or equal-effort test."
+  },
+  "pack_sha256": {
+    "hud": {
+      "CARFORC.RES": "27a96139418b8e3d6c711c4f37de80b4e88f172ac289a07a380c0183988d1d13",
+      "STFORC.3SH": "9a7db821811c3ced7f2750220162ef0199a828b9e7c28abd85f7cab3300af252",
+      "STDAFORC.VSH": "25abfedead5eb094d80e96976ab6883c1a611b9becc763181fcb66a994b2118e",
+      "STDBFORC.VSH": "9979087c697de7725dd3abde036b73a3a24694b4e686e5bb3c66c7795c6a1050"
+    },
+    "vanilla": {
+      "CARFORC.RES": "bf558d1ec4df922ef82f28c8dcce4b93fb966ad50dc4ae64f02a86f9d9a119c3",
+      "STFORC.3SH": "9a7db821811c3ced7f2750220162ef0199a828b9e7c28abd85f7cab3300af252",
+      "STDAFORC.VSH": "023337f20e4dfbc0fec92f23651a56adb78386ae739dcc715abb6b41bf142f73",
+      "STDBFORC.VSH": "8e9b325b7889566175d5ecfb16ad243340ff8b4680632a4b31b51da558fc2df2"
+    }
+  },
+  "geometry": {
+    "car0": {
+      "vertices": 229,
+      "primitives": 186,
+      "paintjobs": 1,
+      "degenerate_polygon_indices": []
+    },
+    "car1": {
+      "vertices": 229,
+      "primitives": 186,
+      "paintjobs": 1,
+      "degenerate_polygon_indices": []
+    },
+    "car2": {
+      "vertices": 221,
+      "primitives": 158,
+      "paintjobs": 1,
+      "degenerate_polygon_indices": []
+    }
+  },
+  "static_cockpit_warning": [
+    "ins2: outside DASH rectangle"
+  ],
+  "flat_and_brake_vanilla_identical": true,
+  "limits": [
+    "DOS original not tested; both declared variants replayed in native BB1.1.",
+    "PG tests are observations only, not proof PG can never trigger.",
+    "Flat peak from clean available 1.75 km straight; not theoretical infinite road.",
+    "The freestyle lap has all-four-grass ticks and is not OWOOT."
+  ]
+}
