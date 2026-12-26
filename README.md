@@ -20,3 +20,5 @@ Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.githu
 21. [Evel Knievel Harley-Davidson XR-750 — EV75 V12](packs/evel-knievel-xr750/) — a stunt motorcycle with original VGA artwork, reversible installer, optional visual-lean/open-cockpit engine and [native ReStunts report](homologation/reports/HRT_NATIVE_EV75.html) and [The Stung road test](https://youtu.be/iGgiKQc5JIw).
 
 22. [Elica EVX — ELZK V5](packs/elica-evx/) — fictional eight-wheel electric racing prototype, eleven liveries, optional dedicated 6WS engine, [native performance report](homologation/reports/HRT_NATIVE_ELZK.html), [The Stung test](https://youtu.be/24PUcuoBfgU).
+
+23. [Batmobile 1989 — BAT9 V19](packs/batmobile-1989/) — cinematic tribute with VGA cockpit, five-speed transmission, reversible installer and [native performance report](homologation/reports/HRT_NATIVE_BAT9.html).

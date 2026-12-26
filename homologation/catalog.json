@@ -246,6 +246,27 @@
       "note": "Independent native ReStunts V5 tests and a completed 1:37.60 TOP STUNTS demo lap, manual, 20 Hz, zero penalties. Strict OWOOT not tested. Flat 295.19 km/h; separate ramp-assisted Power Gear 370.17 km/h. Six diagnostic bench sequences.",
       "replayPath": "replays/ELZKV5.RPL",
       "youtubeUrl": "https://youtu.be/24PUcuoBfgU"
+    },
+    {
+      "code": "BAT9",
+      "name": "Batmobile 1989",
+      "category": "Cinematic arcade GT",
+      "date": "2026-12-26",
+      "lapSeconds": 131.35,
+      "maxLapMph": 171.2344,
+      "averageLapMph": 96.3187312143129,
+      "topKph": 239.0190165,
+      "acceleration100": 4.5,
+      "powerHp": null,
+      "testsPassed": 6,
+      "testsTotal": 6,
+      "track": "TOPSTNT.TRK",
+      "replay": "STG-BAT9.RPL",
+      "replayPath": "replays/STG-BAT9.RPL",
+      "reportPath": "reports/HRT_NATIVE_BAT9.html",
+      "thumbnail": "thumbnails/BAT9_SHOWROOM.png",
+      "source": "native",
+      "note": "Independent native ReStunts V19 diagnostic tests and completed AI-driven TOP STUNTS demo lap, 2:11.35, manual, zero penalty; OWOOT disabled, not certified. Flat 239.02 km/h; ramp-assisted Power Gear 394.29 km/h. Six diagnostic sequences: flat, braking and four ramps."
     }
   ]
 }

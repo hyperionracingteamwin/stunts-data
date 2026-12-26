@@ -802,6 +802,38 @@
       "bitmap": "packs/elica-evx/cover_v5.bmp",
       "native_replay": "homologation/replays/ELZKV5.RPL",
       "youtubeUrl": "https://youtu.be/24PUcuoBfgU"
+    },
+    {
+      "id": "batmobile-1989",
+      "number": "23",
+      "title": "Batmobile 1989",
+      "subtitle": "BAT9 · V19 · Cinematic arcade GT",
+      "car": "Batmobile 1989",
+      "description": "A Stunts tribute to the unmistakable 1989 Batmobile, with a sculpted long-nose body, black bodywork, sweeping rear fins and a detailed cinematic VGA cockpit with a moving gear selector and CRT display. V19 retains the original geometry and cockpit while bringing a carefully tested grip improvement. Five-speed transmission and native Power Gear offer a spirited arcade driving experience.",
+      "archive": "packs/batmobile-1989/Batmobile_1989_V19.zip",
+      "cover": "packs/batmobile-1989/cover_v19.png",
+      "version": "V19",
+      "platform": "Stunts 1.1 VGA · Windows / DOSBox on Windows",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "1989 film tribute",
+        "5-speed gearbox",
+        "VGA CRT cockpit",
+        "Native Power Gear"
+      ],
+      "install": "Close Stunts and ReStunts. Extract the V19 folder into your existing game directory. Double-click INSTALL.CMD, choose the correct game directory when prompted, then start your normal Stunts launcher. UNINSTALL.CMD restores backed-up resources. Windows PowerShell required. Original game files are not included.",
+      "bytes": 26952,
+      "sha256": "db4517d11603698f0cb4b54b032f842e6f18a93432a62a144fab76737561fe8c",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "BAT9 V19 · NATIVE ReSTUNTS SHOWROOM · 320 × 200 · VGA",
+      "cover_alt": "Batmobile 1989 V19 in the native ReStunts showroom.",
+      "notes": "Native ReStunts BB1.1 at 20 Hz: 0–60 mph 4.25 s; 0–100 km/h 4.50 s; observed flat maximum 148.52 mph / 239.02 km/h; separate ramp-assisted Power Gear 245 mph / 394.29 km/h; braking from 100.60 km/h in 3.25 s / 40.68 m; grip 330. TOP STUNTS: 2:11.35, manual, zero penalties, OWOOT disabled, not certified (grass-wheel contacts occurred). Game performance figures only; original DOS executable not independently tested.",
+      "bitmap": "packs/batmobile-1989/cover_v19.bmp",
+      "cover_version": "1",
+      "native_report": "homologation/reports/HRT_NATIVE_BAT9.html",
+      "native_replay": "homologation/replays/STG-BAT9.RPL"
     }
   ],
   "replay_collections": [
