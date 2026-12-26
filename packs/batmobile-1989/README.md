@@ -21,3 +21,7 @@ This distribution includes only original game resources, reversible installer, n
 ## Native VGA gallery
 
 ![Native showroom](BAT9_SHOWROOM.png)
+
+![On track — native chase view](BAT9_GAME.png)
+
+![First-person cockpit — gear selector visible](BAT9_COCKPIT.png)
