@@ -312,6 +312,27 @@
       "source": "native",
       "note": "V33 actual deterministic native flat/braking tests, manual TOP STUNTS 1:54.75, strict OWOOT pass and zero penalties. Mean speed includes 20 cooldown ticks; no original DOS test.",
       "youtubeUrl": "https://youtu.be/WRoQVfKczGU"
+    },
+    {
+      "code": "CAES",
+      "name": "Renault Sherpa 5 Rally / CAESAR",
+      "category": "Heavy utility truck",
+      "date": "2026-12-28",
+      "lapSeconds": 148.2,
+      "maxLapMph": 116.312,
+      "averageLapMph": 87.13,
+      "topKph": 184.885965,
+      "acceleration100": 5.2,
+      "powerHp": null,
+      "testsPassed": 2,
+      "testsTotal": 2,
+      "track": "TOPSTNT.TRK",
+      "replay": "TCAES.RPL",
+      "replayPath": "replays/TCAES.RPL",
+      "reportPath": "reports/HRT_NATIVE_CAES.html",
+      "thumbnail": "thumbnails/CAES_VGA.png",
+      "source": "native",
+      "note": "V33 native flat and brake tests; TOP STUNTS 2:28.20 manual, strict OWOOT PASS; 20 Hz. In-game measurements only."
     }
   ]
 }

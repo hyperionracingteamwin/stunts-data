@@ -960,7 +960,9 @@
       "cover_height": 180,
       "cover_caption": "CAES V33 · NATIVE ReSTUNTS SHOWROOM CAPTURE",
       "cover_alt": "Renault Sherpa 5 Rally in the Stunts showroom.",
-      "notes": "Native game test: 0–100 km/h in 5.20 s; observed flat maximum 184.89 km/h. Purely in-game driving figures."
+      "notes": "Native game test: 0–100 km/h in 5.20 s; observed flat maximum 184.89 km/h. Purely in-game driving figures. THE STUNG completed TOP STUNTS in 2:28.20, manual, strict native OWOOT PASS.",
+      "native_report": "homologation/reports/HRT_NATIVE_CAES.html",
+      "native_replay": "homologation/replays/TCAES.RPL"
     }
   ],
   "replay_collections": [

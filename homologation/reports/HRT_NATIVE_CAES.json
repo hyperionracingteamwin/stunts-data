@@ -1,0 +1,35 @@
+{
+  "code": "CAES",
+  "version": "V33",
+  "testDate": "2026-12-28",
+  "game": "ReStunts BB1.1 at 20 Hz",
+  "flat": {
+    "mph60": 4.95,
+    "kph100": 5.2,
+    "mph100": 11.55,
+    "quarterMile": 13.8,
+    "halfMile": 21.9,
+    "maxMph": 114.8828125,
+    "maxKph": 184.885965,
+    "grip": 250,
+    "gears": 5,
+    "brakeEntryKph": 100.18795,
+    "brakeTimeS": 3.2,
+    "brakeDistanceM": 39.37159,
+    "pgFlatIdentical": true
+  },
+  "topStunts": {
+    "track": "TOPSTNT.TRK",
+    "timeSeconds": 148.2,
+    "finishTicks": 2964,
+    "manual": true,
+    "strictOWOOT": true,
+    "peakMph": 116.312,
+    "meanMph": 87.13,
+    "replaySha256": "568d63945b67daf1192fb611009d298eba750509a4276def4e94eb3444735c69",
+    "bniSha256": "b065dc745fc723482590ae5532ad45a6c9ac90f678f95803db1ea01d91f7c7de",
+    "seed": 2,
+    "evaluations": 40000
+  },
+  "notes": "In-game race and flat measurements only; no real-world vehicle performance simulation."
+}

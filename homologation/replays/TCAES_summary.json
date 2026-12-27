@@ -1,0 +1,31 @@
+{
+  "pilot": "THE STUNG",
+  "track": "TOPSTUNTS",
+  "car": "CAES",
+  "finished": true,
+  "finish_event_observed": true,
+  "finish_seconds": 148.2,
+  "total_seconds": 148.2,
+  "penalty_seconds": 0.0,
+  "recording_seconds": 149.2,
+  "ticks": 2984,
+  "hz": 20,
+  "top_speed_mph": 116.312,
+  "mean_speed_mph": 87.13,
+  "accelerating_s": 102.8,
+  "braking_s": 13.95,
+  "sliding_s": 14.45,
+  "steering_s": 105.6,
+  "airborne_events": 3,
+  "airborne_s": 4.25,
+  "longest_airborne_s": 2.0,
+  "peak_estimated_lateral_g": 192.354,
+  "first_crash_seconds": null,
+  "confidence": "Engine-tick-state, conditional on matching simulator/car/physics resources",
+  "limitations": [
+    "The Stung autonomous solver controls the player car, not the legacy opponent.",
+    "Peak lateral g is kinematic, not the maximum tire grip coefficient.",
+    "NoRH is a property of the uninterrupted generated replay; RPL alone is not independent proof.",
+    "Performance depends on the search algorithm and fixed evaluation budget, not only on the vehicle."
+  ]
+}
