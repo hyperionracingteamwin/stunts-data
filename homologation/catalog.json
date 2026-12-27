@@ -310,7 +310,8 @@
       "reportPath": "reports/HRT_NATIVE_TB90.html",
       "thumbnail": "thumbnails/TB90_VGA.png",
       "source": "native",
-      "note": "V33 actual deterministic native flat/braking tests, manual TOP STUNTS 1:54.75, strict OWOOT pass and zero penalties. Mean speed includes 20 cooldown ticks; no original DOS test."
+      "note": "V33 actual deterministic native flat/braking tests, manual TOP STUNTS 1:54.75, strict OWOOT pass and zero penalties. Mean speed includes 20 cooldown ticks; no original DOS test.",
+      "youtubeUrl": "https://youtu.be/WRoQVfKczGU"
     }
   ]
 }
