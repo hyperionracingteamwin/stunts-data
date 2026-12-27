@@ -867,6 +867,38 @@
       "native_report": "homologation/reports/HRT_NATIVE_FORC.html",
       "native_replay": "homologation/replays/FORCTOP.RPL",
       "youtubeUrl": "https://youtu.be/Kq_r4_ZmxvA"
+    },
+    {
+      "id": "mad-max-interceptor-1979",
+      "number": "25",
+      "title": "Mad Max Interceptor (1979)",
+      "subtitle": "MM79 · V36 · Classic muscle / cinematic GT",
+      "car": "Mad Max Interceptor (1979)",
+      "description": "A Stunts tribute to the Black Pursuit Special from the original 1979 Mad Max. Sculpted black bodywork, chrome supercharger, yellow grille-covered headlamps, side exhausts and a detailed period VGA cockpit. Four-speed transmission and a deliberately modest native Power Gear provide a cinematic boost without turning it into an unlimited hypercar.",
+      "archive": "packs/mad-max-interceptor-1979/Mad_Max_Interceptor_1979_V36.zip",
+      "cover": "packs/mad-max-interceptor-1979/cover_v36.png",
+      "version": "V36",
+      "platform": "Stunts 1.1 VGA · Windows / DOSBox on Windows",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "1979 film tribute",
+        "Classic muscle",
+        "4-speed transmission",
+        "Native Power Gear"
+      ],
+      "install": "Close Stunts and ReStunts. Extract the V36 folder into your existing game directory (not the individual files directly into it). Run INSTALL.CMD; then use your normal game launcher. UNINSTALL.CMD restores backed-up resources. Windows PowerShell required. No original game data included.",
+      "bytes": 25489,
+      "sha256": "e6fc8054e4f5bc644fcdab6518d7f6f5f2edb197ae007a4632a05fbda213843b",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "MM79 V36 · NATIVE ReSTUNTS SHOWROOM · 320 × 200 · VGA",
+      "cover_alt": "Mad Max Interceptor V36 in the actual native ReStunts showroom.",
+      "notes": "Native ReStunts BB1.1 at 20 Hz: 0–60 mph 5.20 s; 0–100 km/h 5.45 s; observed flat maximum 145.09 mph / 233.50 km/h; separate ramp-assisted Power Gear 168.04 mph / 270.43 km/h; braking from 100.40 km/h in 3.75 s / 51.07 m; grip 244. TOP STUNTS: 2:09.30 manual, zero penalties, strict native OWOOT pass on three repeats (25 ticks with at least one wheel on grass; never all four). Game performance only; no independent DOS test of V36.",
+      "cover_version": "1",
+      "native_report": "homologation/reports/HRT_NATIVE_MM79.html",
+      "native_replay": "homologation/replays/MM79TOP.RPL",
+      "bitmap": "packs/mad-max-interceptor-1979/cover_v36.bmp"
     }
   ],
   "replay_collections": [
