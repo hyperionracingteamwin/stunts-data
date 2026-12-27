@@ -1,0 +1,82 @@
+{
+  "car": "TB90",
+  "version": "V33",
+  "engine": "ReStunts BB1.1, 20 Hz",
+  "measurements": {
+    "0_60_mph_s": 4.55,
+    "0_100_kmh_s": 4.65,
+    "0_100_mph_s": 7.5,
+    "quarter_mile_s": 12.0,
+    "half_mile_s": 17.9,
+    "dry_top_mph": 191.67578125,
+    "dry_top_kmh": 308.4722685,
+    "brake_onset_kmh": 100.9787215,
+    "braking_time_s": 2.55,
+    "braking_distance_m": 34.0871175,
+    "grip_parameter": 390,
+    "gears": 4
+  },
+  "flat_repeat_sha256": "af3a5cfb63ac925f8f205e2ab15dea7811fb1d3a6b7b826c0885bf287a76da7b",
+  "previous_unchanged_physics_native_ramps": {
+    "FLAT": {
+      "on_peak": 191.74609375,
+      "off_peak": 191.74609375,
+      "max_delta_mph": 0.0,
+      "equal_ticks": 730,
+      "ticks": 730
+    },
+    "R1626": {
+      "on_peak": 202.90234375,
+      "off_peak": 202.90234375,
+      "max_delta_mph": 0.74609375,
+      "equal_ticks": 466,
+      "ticks": 730
+    },
+    "R1826": {
+      "on_peak": 203.33203125,
+      "off_peak": 203.33203125,
+      "max_delta_mph": 0.35546875,
+      "equal_ticks": 497,
+      "ticks": 730
+    },
+    "R2026": {
+      "on_peak": 197.34375,
+      "off_peak": 197.34375,
+      "max_delta_mph": 0.0,
+      "equal_ticks": 730,
+      "ticks": 730
+    },
+    "R2226": {
+      "on_peak": 204.03125,
+      "off_peak": 204.03125,
+      "max_delta_mph": 0.0703125,
+      "equal_ticks": 576,
+      "ticks": 730
+    },
+    "R2426": {
+      "on_peak": 202.73046875,
+      "off_peak": 202.73046875,
+      "max_delta_mph": 0.015625,
+      "equal_ticks": 602,
+      "ticks": 730
+    }
+  },
+  "TOP_STUNTS": {
+    "finish_seconds": 114.75,
+    "finish_ticks": 2295,
+    "recording_ticks": 2315,
+    "manual": true,
+    "strict_OWOOT": "PASS",
+    "penalty_seconds": 0.0,
+    "peak_mph": 163.887,
+    "mean_mph_including_cooldown": 109.09,
+    "replay_sha256": "0128f10fb1752c99ec9625d67fa4cc4c37b45d6b2d19928f723c3e3dc0483ce7",
+    "board_rank_at_release": 9
+  },
+  "native_resources_sha256": {
+    "CARTB90.RES": "0be15faad9b2acb9325e51b7c0ed6f4bea5f8f47e2a1305141a4a6278b32d07c",
+    "STTB90.3SH": "5ba3ecbd5e343f5a47ea9fd01fd83a204150ee2ed33455c1bdf71c6fa969900a",
+    "STDATB90.VSH": "35380b291e6796913a1653715a83032040633827e6cbbcbf8f65d73ef62aa5d9",
+    "STDBTB90.VSH": "51058aaec0c89bca3daddca7d7177e60c4d5f9766355edb63592747c35d1db2f"
+  }
+}

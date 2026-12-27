@@ -903,6 +903,36 @@
       "native_replay": "homologation/replays/MM79TOP.RPL",
       "bitmap": "packs/mad-max-interceptor-1979/cover_v36.bmp",
       "youtubeUrl": "https://youtu.be/7EeKZqxf7fY"
+    },
+    {
+      "id": "ford-thunderbird-davey-allison-1990",
+      "number": "26",
+      "title": "Ford Thunderbird 1990 · Davey Allison #28",
+      "subtitle": "TB90 · V33 · NASCAR stock car",
+      "car": "Ford Thunderbird 1990 · Davey Allison #28",
+      "description": "Davey Allison’s black Texaco Havoline Thunderbird, with a four-speed stock-car setup, yellow rims and a ray-traced VGA cockpit. The rear windscreen is triangulated and shares a depth-sort group with the parcel shelf, preserving the transparent glass at oblique angles.",
+      "archive": "packs/ford-thunderbird-davey-allison-1990/Ford_Thunderbird_Davey_Allison_28_V33.zip",
+      "cover": "packs/ford-thunderbird-davey-allison-1990/cover_v33.png",
+      "version": "V33",
+      "platform": "Stunts 1.1 VGA · Windows/DOSBox",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "NASCAR 1990",
+        "4-speed transmission",
+        "Ray-traced VGA cockpit",
+        "No Power Gear"
+      ],
+      "install": "Close Stunts. Extract the V33 folder inside your existing game directory. Run INSTALL.CMD or copy the four native TB90 resources into your Stunts folder. UNINSTALL.CMD restores backed-up resources. No original game data included.",
+      "bytes": 24152,
+      "sha256": "14136118b331a09d65cfaf5dce3ab6eb26946feb56c807d2566aba8d0420eb56",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "TB90 V33 · NATIVE ReSTUNTS SHOWROOM · 320 × 200 · VGA",
+      "cover_alt": "Ford Thunderbird Davey Allison #28 in the native ReStunts showroom.",
+      "notes": "Native ReStunts BB1.1 at 20 Hz: 0–60 mph 4.55 s; 0–100 km/h 4.65 s; dry paved maximum 191.68 mph / 308.47 km/h; braking from 100.98 km/h in 2.55 s / 34.09 m; grip 390. No Power Gear gain observed in previous ramp probes of the unchanged physics. TOP STUNTS: 1:54.75, manual, strict native OWOOT PASS, zero penalties; ninth on the board at release. Game performance, not historical measurements.",
+      "native_report": "homologation/reports/HRT_NATIVE_TB90.html",
+      "native_replay": "homologation/replays/TTB90.RPL"
     }
   ],
   "replay_collections": [

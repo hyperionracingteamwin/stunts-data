@@ -290,6 +290,27 @@
       "source": "native",
       "note": "Native ReStunts V28 diagnostics and freestyle demo, 2:10.70, zero penalty, non-OWOOT. Separate strict OWOOT 2:40.55 zero penalty. Identical native physics for HUD and Vanilla. Flat 206.03 km/h. V29 visual correction: both rear stop lamps remain visible together at all 13 rear-sector angles in a native 32-angle showroom sweep; FORCTOP physics trace is byte-identical to V28.",
       "youtubeUrl": "https://youtu.be/Kq_r4_ZmxvA"
+    },
+    {
+      "code": "TB90",
+      "name": "Ford Thunderbird 1990 · Davey Allison #28",
+      "category": "NASCAR stock car",
+      "date": "2026-12-27",
+      "lapSeconds": 114.75,
+      "maxLapMph": 163.887,
+      "averageLapMph": 109.09,
+      "topKph": 308.47,
+      "acceleration100": 4.65,
+      "powerHp": null,
+      "testsPassed": 2,
+      "testsTotal": 2,
+      "track": "TOPSTNT.TRK",
+      "replay": "TTB90.RPL",
+      "replayPath": "replays/TTB90.RPL",
+      "reportPath": "reports/HRT_NATIVE_TB90.html",
+      "thumbnail": "thumbnails/TB90_VGA.png",
+      "source": "native",
+      "note": "V33 actual deterministic native flat/braking tests, manual TOP STUNTS 1:54.75, strict OWOOT pass and zero penalties. Mean speed includes 20 cooldown ticks; no original DOS test."
     }
   ]
 }
