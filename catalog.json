@@ -934,6 +934,33 @@
       "native_report": "homologation/reports/HRT_NATIVE_TB90.html",
       "native_replay": "homologation/replays/TTB90.RPL",
       "youtubeUrl": "https://youtu.be/WRoQVfKczGU"
+    },
+    {
+      "id": "renault-sherpa5-rally",
+      "number": "27",
+      "title": "Renault Sherpa 5 Rally / CAESAR",
+      "subtitle": "CAES · V33 · Heavy utility truck",
+      "car": "Renault Sherpa 5 Rally / CAESAR",
+      "description": "A six-wheel truck for Stunts inspired by the Sherpa 5. All six wheels are rendered with the game’s native wheel primitives; the rear equipment is static scenery. The VGA cockpit features a large inclined steering wheel and French and Ukrainian flags.",
+      "archive": "packs/renault-sherpa5-rally/Sherpa5_Rally_V33_Stunts.zip",
+      "cover": "packs/renault-sherpa5-rally/cover_v33.png",
+      "version": "V33",
+      "platform": "Stunts 1.1 VGA / ReStunts",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Six wheels",
+        "Heavy utility",
+        "VGA cockpit"
+      ],
+      "install": "Close Stunts and copy the four extracted CAES files into your game directory. Back up any existing CAES files first.",
+      "bytes": 25956,
+      "sha256": "134efcdb129af06060860be786d709616c015c9ebe92fc9f1f9fee8cacbbdf43",
+      "download_enabled": true,
+      "cover_width": 240,
+      "cover_height": 180,
+      "cover_caption": "CAES V33 · NATIVE ReSTUNTS SHOWROOM CAPTURE",
+      "cover_alt": "Renault Sherpa 5 Rally in the Stunts showroom.",
+      "notes": "Native game test: 0–100 km/h in 5.20 s; observed flat maximum 184.89 km/h. Purely in-game driving figures."
     }
   ],
   "replay_collections": [
