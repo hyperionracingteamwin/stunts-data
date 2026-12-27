@@ -332,7 +332,8 @@
       "reportPath": "reports/HRT_NATIVE_CAES.html",
       "thumbnail": "thumbnails/CAES_VGA.png",
       "source": "native",
-      "note": "V33 native flat and brake tests; TOP STUNTS 2:28.20 manual, strict OWOOT PASS; 20 Hz. In-game measurements only."
+      "note": "V33 native flat and brake tests; TOP STUNTS 2:28.20 manual, strict OWOOT PASS; 20 Hz. In-game measurements only.",
+      "youtubeUrl": "https://youtu.be/namtIvu49UE"
     }
   ]
 }
