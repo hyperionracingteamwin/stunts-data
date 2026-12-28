@@ -1,0 +1,64 @@
+{
+  "version": "V20 unified release",
+  "native_showroom_fields": [
+    "CITROEN MY AMI BUGGY 2023",
+    "REAL 6 kW / 45 KM/H",
+    "0-45: 10.50 S (TEST)",
+    "VMAX: 45.19 KM/H (TEST)",
+    "40-0: 2.00 S / 10.6 M",
+    "0-100 KM/H: N/A",
+    "by Alain il Professore"
+  ],
+  "original_edes": "CITROEN MY AMI BUGGY 2023]6 kW ELECTRIC]45 KM/H (TARGET)]1 SPEED - KHAKI EDITION]BY ALAIN IL PROFESSORE\u0000",
+  "max_line_chars": 25,
+  "simd_identical": true,
+  "simd_sha256": "16dca55a46e95ffcaaf581b31f35209b4653f4caf0906767e440af51f2f297ea",
+  "only_CAR_field_changed": "edes",
+  "historical_specs": {
+    "power_kw": 6,
+    "top_speed_kmh": 45,
+    "0_45_seconds": 10,
+    "reference": "https://www.media.stellantis.com/de-de/citroen/press/citroen-ami-elektrischer-cityflitzer-kommt-in-diesem-jahr-nach-deutschland"
+  },
+  "native_flat_test": {
+    "engine": "BB1.1 at 20Hz, DEFAULT straight, 600 ticks acceleration and brake inputs",
+    "0_40_s": 9.15,
+    "0_45_s": 10.5,
+    "maximum_kmh": 45.1874,
+    "maximum_mph": 28.0781,
+    "brake_kmh_start": 40.0827,
+    "brake_s": 2.0,
+    "brake_m": 10.62,
+    "0_100": "not reached / N/A"
+  },
+  "unchanged": [
+    "STAMBG.3SH",
+    "STDAAMBG.VSH",
+    "STDBAMBG.VSH"
+  ],
+  "native_DEFAULT": {
+    "seconds": 373.35,
+    "ticks": 7467,
+    "track": "DEFAULT.TRK",
+    "mode": "FREE",
+    "penalties": 0,
+    "rpl_sha256": "a13561ce2d9607347c256aa719c2f76155bf63bf9854d4b393a4186360526293"
+  },
+  "city_loop": {
+    "seconds": 131.5,
+    "ticks": 2630,
+    "track": "AMICITY.TRK",
+    "mode": "strict OWOOT",
+    "maximum_mph": 28.08,
+    "penalties": 0
+  },
+  "top_stunts": {
+    "track": "TOPSTNT.TRK",
+    "completed": false,
+    "rank": null
+  },
+  "simd_parameters": {
+    "number_of_gears": 1,
+    "grip": 180
+  }
+}

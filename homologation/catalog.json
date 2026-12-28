@@ -334,6 +334,25 @@
       "source": "native",
       "note": "V33 native flat and brake tests; TOP STUNTS 2:28.20 manual, strict OWOOT PASS; 20 Hz. In-game measurements only.",
       "youtubeUrl": "https://youtu.be/namtIvu49UE"
+    },
+    {
+      "code": "AMBG",
+      "name": "Citroën My Ami Buggy II (2023)",
+      "category": "Electric quadricycle",
+      "date": "2026-12-28",
+      "lapSeconds": null,
+      "maxLapMph": null,
+      "averageLapMph": null,
+      "topKph": 45.1874,
+      "acceleration100": null,
+      "powerHp": null,
+      "testsPassed": 2,
+      "testsTotal": 2,
+      "track": "TOPSTNT.TRK",
+      "reportPath": "reports/HRT_NATIVE_AMBG.html",
+      "thumbnail": "thumbnails/AMBG_GAME.png",
+      "source": "native",
+      "note": "Native BB1.1 at 20 Hz: 0–45 km/h 10.50 s; observed flat maximum 45.19 km/h (28.08 mph); braking from 40.08 km/h in 2.00 s / 10.62 m; one gear, grip 180. A free-mode DEFAULT demonstration finished in 6:13.35. City Loop exhibition: 2:11.50, strict native OWOOT PASS. No completed TOP STUNTS lap verified; no Power Laps ranking."
     }
   ]
 }

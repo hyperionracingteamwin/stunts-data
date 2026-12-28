@@ -964,6 +964,36 @@
       "native_report": "homologation/reports/HRT_NATIVE_CAES.html",
       "native_replay": "homologation/replays/TCAES.RPL",
       "youtubeUrl": "https://youtu.be/namtIvu49UE"
+    },
+    {
+      "id": "citroen-my-ami-buggy-2023",
+      "number": "28",
+      "title": "Citroën My Ami Buggy II (2023)",
+      "subtitle": "AMBG · V20 · Electric quadricycle",
+      "car": "Citroën My Ami Buggy II (2023)",
+      "description": "The 2023 second-edition electric microcar, with a folded fabric roof, open side gates and gold-coloured wheels. This mineral-grey Stunts rendition includes the steering-wheel pouch, monochrome LCD and a working steering animation. Both editions use one identical set of four resources; the optional stand-alone ReStunts extension activates the N/D selector.",
+      "archive": "packs/citroen-my-ami-buggy-2023/Citroen_My_Ami_Buggy_2023_V20_UNIFIED.zip",
+      "cover": "packs/citroen-my-ami-buggy-2023/cover_v20.png",
+      "version": "V20",
+      "platform": "Stunts 1.1 VGA / ReStunts",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Electric quadricycle",
+        "Single forward gear",
+        "VGA cockpit",
+        "Optional N/D display"
+      ],
+      "install": "Close Stunts and copy the four AMBG resources from the archive root into your existing game-data directory, backing up any prior AMBG files. Vanilla and stock ReStunts use the same car. Optional dynamic N/D runs via a separate ReStunts executable and its own DLLs; never overwrite another engine.",
+      "bytes": 3193311,
+      "sha256": "37512c8242d196f071b38d27b7121c10d83bbf2e0fc3c825b8613d5799d9e6cd",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 230,
+      "cover_caption": "AMBG V20 · SOURCE-DERIVED 3SH PROJECTION",
+      "cover_alt": "Citroën My Ami Buggy II in the mineral-grey Stunts livery.",
+      "notes": "Native BB1.1 at 20 Hz: 0–45 km/h 10.50 s; observed flat maximum 45.19 km/h (28.08 mph); braking from 40.08 km/h in 2.00 s / 10.62 m; one gear, grip 180. A free-mode DEFAULT demonstration finished in 6:13.35. City Loop exhibition: 2:11.50, strict native OWOOT PASS. No completed TOP STUNTS lap verified; no Power Laps ranking.",
+      "native_report": "homologation/reports/HRT_NATIVE_AMBG.html",
+      "native_replay": "homologation/replays/QAAMB20.RPL"
     }
   ],
   "replay_collections": [
