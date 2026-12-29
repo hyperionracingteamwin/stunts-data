@@ -28,3 +28,5 @@ TOP STUNTS: **2:14.85**, strict OWOOT, independent native validation 3/3. Peak d
 ![Native game capture](cover_v66.png)
 
 [Rear view](rear_v66.png) · [Bridge view](bridge_v66.png) · [Cockpit resource preview](dashboard_v66.png).
+
+[Watch THE STUNG](https://youtu.be/7xdkD7wTPqY) · [Stunts Wiki](https://wiki.stunts.hu/wiki/Toyota_Prius_GT_2004).

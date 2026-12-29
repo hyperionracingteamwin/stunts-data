@@ -374,7 +374,8 @@
       "reportPath": "reports/HRT_NATIVE_PR20.html",
       "thumbnail": "thumbnails/PR20_VGA.png",
       "source": "native",
-      "note": "V66 deterministic flat test reproduced V56; strict OWOOT TOP STUNTS 2:14.85 (2697 ticks at 20 Hz), PG enabled, manual transmission. Historical Toyota measurements are separate."
+      "note": "V66 deterministic flat test reproduced V56; strict OWOOT TOP STUNTS 2:14.85 (2697 ticks at 20 Hz), PG enabled, manual transmission. Historical Toyota measurements are separate.",
+      "youtubeUrl": "https://youtu.be/7xdkD7wTPqY"
     }
   ]
 }
