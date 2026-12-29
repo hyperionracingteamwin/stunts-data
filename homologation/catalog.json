@@ -396,7 +396,8 @@
       "reportPath": "reports/HRT_NATIVE_SH85.html",
       "thumbnail": "thumbnails/SH85_VGA.png",
       "source": "native",
-      "note": "V37 native flat, braking and TOP STUNTS tests; 2:08.15 strict OWOOT pass, 2563 finish ticks at 20 Hz. 355.81 km/h observed on a finite flat strip (not an ultimate maximum). Display 300 mph fictional."
+      "note": "V37 native flat, braking and TOP STUNTS tests; 2:08.15 strict OWOOT pass, 2563 finish ticks at 20 Hz. 355.81 km/h observed on a finite flat strip (not an ultimate maximum). Display 300 mph fictional.",
+      "youtubeUrl": "https://youtu.be/AGjVCU7VRSE"
     }
   ]
 }
