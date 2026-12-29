@@ -376,6 +376,27 @@
       "source": "native",
       "note": "V66 deterministic flat test reproduced V56; strict OWOOT TOP STUNTS 2:14.85 (2697 ticks at 20 Hz), PG enabled, manual transmission. Historical Toyota measurements are separate.",
       "youtubeUrl": "https://youtu.be/7xdkD7wTPqY"
+    },
+    {
+      "code": "SH85",
+      "name": "Street Hawk (1985) · Tonnerre mécanique",
+      "category": "Stunt motorcycle",
+      "date": "2026-12-29",
+      "lapSeconds": 128.15,
+      "maxLapMph": 175.01,
+      "averageLapMph": 97.36,
+      "topKph": 355.81,
+      "acceleration100": 2.45,
+      "powerHp": null,
+      "testsPassed": 3,
+      "testsTotal": 3,
+      "track": "TOPSTNT.TRK",
+      "replay": "SHTOP37.RPL",
+      "replayPath": "replays/SHTOP37.RPL",
+      "reportPath": "reports/HRT_NATIVE_SH85.html",
+      "thumbnail": "thumbnails/SH85_VGA.png",
+      "source": "native",
+      "note": "V37 native flat, braking and TOP STUNTS tests; 2:08.15 strict OWOOT pass, 2563 finish ticks at 20 Hz. 355.81 km/h observed on a finite flat strip (not an ultimate maximum). Display 300 mph fictional."
     }
   ]
 }

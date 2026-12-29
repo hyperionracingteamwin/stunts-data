@@ -1027,6 +1027,37 @@
       "native_report": "homologation/reports/HRT_NATIVE_PR20.html",
       "native_replay": "homologation/replays/PRIUGT66.RPL",
       "youtubeUrl": "https://youtu.be/7xdkD7wTPqY"
+    },
+    {
+      "id": "street-hawk-1985",
+      "number": "30",
+      "title": "Street Hawk (1985) · Tonnerre mécanique",
+      "subtitle": "SH85 · V37 · Stunt motorcycle",
+      "car": "Street Hawk (1985)",
+      "description": "The black motorcycle from the 1985 TV series. The VGA speedometer shows the actual speed below 200 mph, then switches to the fictional 300 mph. Real road visibility, six sequential gears and a photo-derived cockpit.",
+      "archive": "packs/street-hawk-1985/Street_Hawk_SH85_V37_Fluidite_Freinage_Stunts_ReStunts.zip",
+      "cover": "packs/street-hawk-1985/cover_v37.png",
+      "version": "V37",
+      "platform": "Stunts 1.1 VGA / ReStunts",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Stunt motorcycle",
+        "Hyperthrust",
+        "6-speed sequential",
+        "Photo-derived cockpit",
+        "Unified resources"
+      ],
+      "install": "Back up existing SH85 files, then copy CARSH85.RES, STSH85.3SH, STDASH85.VSH and STDBSH85.VSH into your own Stunts data directory. No executable patch required.",
+      "bytes": 12071,
+      "sha256": "02378ec720c0a5485d581d7f299f3a50dd726b8af7886f575d7cf52c783c5869",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "SH85 V37 · NATIVE ReSTUNTS ROAD CAPTURE",
+      "cover_alt": "Street Hawk SH85 V37 in native ReStunts.",
+      "notes": "Native tests at 20 Hz: 0–100 km/h in 2.45 s, 221.09 mph measured on the flat after 22.50 s. TOP STUNTS 2:08.15, strict OWOOT; lap peaked at 175.01 mph. The 300 mph speedometer reading is fictional.",
+      "native_report": "homologation/reports/HRT_NATIVE_SH85.html",
+      "native_replay": "homologation/replays/SHTOP37.RPL"
     }
   ],
   "replay_collections": [
