@@ -1,0 +1,32 @@
+{
+  "car": "Toyota Prius GT 2004",
+  "version": "V66",
+  "carId": "PR20",
+  "sourceRevision": "c72a18124a94af7569a5ffe751662b750fe83424",
+  "track": "TOPSTNT",
+  "trackSHA256": "59699bc1ef57402453993df1789ce661dfd22a5d615fb5f9ca5a2eef912e1839",
+  "replay": "PRIUGT66.RPL",
+  "replaySHA256": "0ba51988c099e7372854d234210de9cf0e5a8b24565509e48d38cc4801fbf8c9",
+  "resourcesSHA256": {
+    "CARPR20.RES": "17fea116f8bcfb2975824a7f1f4f957b4b1049bc414377263b4a7066cae6144f",
+    "STPR20.3SH": "0204af43606796e1b29678dae054ec33f0d5dcc3f65f030a2dddf9de3654f7e2",
+    "STDAPR20.VSH": "f4f7f42e7884dc1f93d140d3565a67985fb8d90354c41fcf0bd3f7ba7267e92a",
+    "STDBPR20.VSH": "7d2b537f1cda866cbc2941eb100a167f0f1862787c18900a87fd5b1baf64f950"
+  },
+  "lapSeconds": 134.85,
+  "finishFrame": 2697,
+  "framesPerSecond": 20,
+  "nativeValidationRuns": 3,
+  "owoot": true,
+  "powerGear": true,
+  "penaltyFrames": 0,
+  "generatorEvaluations": 29904,
+  "maxLapMph": 150.6171875,
+  "averageLapMph": 93.29752386911383,
+  "flatMaxMph": 131.6484375,
+  "flatMaxKph": 211.867623,
+  "flat0To100KphSeconds": 4.9,
+  "flat0To60MphSeconds": 4.7,
+  "flatNativeBNISHA256": "5ac82a177c0c84a2c010277c5e372da2e7b913e8c22126a5be96507195bf9cc7",
+  "notes": "Native ReStunts 1.4.2 verification; lap replay paintjob 12. Physical model verified identical to V56 on FLATOK. Airborne peak is not flat top speed. Dashboard preview is a resource composite, not a dynamic native cockpit capture. Braking was not re-tested."
+}

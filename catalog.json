@@ -995,6 +995,37 @@
       "native_report": "homologation/reports/HRT_NATIVE_AMBG.html",
       "native_replay": "homologation/replays/QAAMB20.RPL",
       "youtubeUrl": "https://youtu.be/CmT2W3rhzZE"
+    },
+    {
+      "id": "toyota-prius-gt-2004",
+      "number": "29",
+      "title": "Toyota Prius GT (2004)",
+      "subtitle": "PR20 · V66 · Hybrid GT",
+      "car": "Toyota Prius GT (2004)",
+      "description": "What if Toyota's 2004 Prius GT prototype had raced in Stunts? One forward gear, instant electric-style torque, twelve silver-centred liveries and the original Goodwood red. A separate P/D display is available for ReStunts. The 212 km/h flat speed is inspired by the Prius that ran at Bonneville.",
+      "archive": "packs/toyota-prius-gt-2004/Toyota_Prius_II_PR20_V66_GT_Debris_2x_Stunts_ReStunts.zip",
+      "cover": "packs/toyota-prius-gt-2004/cover_v66.png",
+      "version": "V66",
+      "platform": "Stunts 1.1 VGA / ReStunts",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Hybrid GT",
+        "12 liveries",
+        "Single forward gear",
+        "Power Gear",
+        "Optional P/D display"
+      ],
+      "install": "Copy the four PR20 resources into your Stunts data folder, backing up older PR20 files first. The same car works in stock Stunts and ReStunts. Use the optional P/D engine in its own folder; never overwrite another engine.",
+      "bytes": 3100537,
+      "sha256": "9f0d0f90f60824d17a0e84de79a865dd3a81f29a1ec458213e814f0ce890f411",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "PR20 V66 · NATIVE ReSTUNTS ROAD CAPTURE",
+      "cover_alt": "Toyota Prius GT V66 in Goodwood silver and red, on TOP STUNTS.",
+      "notes": "Native ReStunts at 20 Hz: 0–100 km/h in 4.90 s, 211.87 km/h on the flat. TOP STUNTS 2:14.85, strict OWOOT. The lap peaked at 242.39 km/h with Power Gear.",
+      "native_report": "homologation/reports/HRT_NATIVE_PR20.html",
+      "native_replay": "homologation/replays/PRIUGT66.RPL"
     }
   ],
   "replay_collections": [

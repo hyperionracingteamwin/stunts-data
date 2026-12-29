@@ -20,3 +20,11 @@ The [V66 unified ZIP](Toyota_Prius_II_PR20_V66_GT_Debris_2x_Stunts_ReStunts.zip)
 Toyota's own historical references: [Goodwood GT](https://media.toyota.co.uk/toyota-prius-gt-joins-the-goodwood-festival-of-speed/) and [Bonneville record car](https://mag.toyota.co.uk/under-skin-of-toyota-land-speed-prius/).
 
 SHA-256 of V66: `9f0d0f90f60824d17a0e84de79a865dd3a81f29a1ec458213e814f0ce890f411`.
+
+## On the track
+
+TOP STUNTS: **2:14.85**, strict OWOOT, independent native validation 3/3. Peak during the lap: 150.62 mph. [Exact replay](../../homologation/replays/PRIUGT66.RPL) · [Native report](../../homologation/reports/HRT_NATIVE_PR20.html).
+
+![Native game capture](cover_v66.png)
+
+[Rear view](rear_v66.png) · [Bridge view](bridge_v66.png) · [Cockpit resource preview](dashboard_v66.png).

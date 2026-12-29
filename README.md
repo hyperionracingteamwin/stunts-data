@@ -26,3 +26,5 @@ Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.githu
 24. [Forcair / Armed Force — FORC V29](packs/forcair-armed-force/) — sci-fi animated-series tribute, reversible installers, optional dedicated HUD engine and [native performance report](homologation/reports/HRT_NATIVE_FORC.html), [The Stung test](https://youtu.be/Kq_r4_ZmxvA).
 
 28. [Citroën My Ami Buggy II (2023) — AMBG V20](packs/citroen-my-ami-buggy-2023/) — a unified Stunts 1.1 / ReStunts car pack; [native performance report](homologation/reports/HRT_NATIVE_AMBG.html).
+
+29. [Toyota Prius GT (2004) — PR20 V66](packs/toyota-prius-gt-2004/) — a unified Stunts 1.1 / ReStunts pack; [native report](homologation/reports/HRT_NATIVE_PR20.html), [TOP STUNTS replay](homologation/replays/PRIUGT66.RPL).

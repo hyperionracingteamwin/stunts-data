@@ -354,6 +354,27 @@
       "source": "native",
       "note": "Native BB1.1 at 20 Hz: 0–45 km/h 10.50 s; observed flat maximum 45.19 km/h (28.08 mph); braking from 40.08 km/h in 2.00 s / 10.62 m; one gear, grip 180. A free-mode DEFAULT demonstration finished in 6:13.35. City Loop exhibition: 2:11.50, strict native OWOOT PASS. No completed TOP STUNTS lap verified; no Power Laps ranking.",
       "youtubeUrl": "https://youtu.be/CmT2W3rhzZE"
+    },
+    {
+      "code": "PR20",
+      "name": "Toyota Prius GT (2004)",
+      "category": "Hybrid GT",
+      "date": "2026-12-29",
+      "lapSeconds": 134.85,
+      "maxLapMph": 150.6171875,
+      "averageLapMph": 93.2975238691,
+      "topKph": 211.867623,
+      "acceleration100": 4.9,
+      "powerHp": null,
+      "testsPassed": 2,
+      "testsTotal": 2,
+      "track": "TOPSTNT.TRK",
+      "replay": "PRIUGT66.RPL",
+      "replayPath": "replays/PRIUGT66.RPL",
+      "reportPath": "reports/HRT_NATIVE_PR20.html",
+      "thumbnail": "thumbnails/PR20_VGA.png",
+      "source": "native",
+      "note": "V66 deterministic flat test reproduced V56; strict OWOOT TOP STUNTS 2:14.85 (2697 ticks at 20 Hz), PG enabled, manual transmission. Historical Toyota measurements are separate."
     }
   ]
 }
