@@ -398,6 +398,27 @@
       "source": "native",
       "note": "V37 native flat, braking and TOP STUNTS tests; 2:08.15 strict OWOOT pass, 2563 finish ticks at 20 Hz. 355.81 km/h observed on a finite flat strip (not an ultimate maximum). Display 300 mph fictional.",
       "youtubeUrl": "https://youtu.be/AGjVCU7VRSE"
+    },
+    {
+      "code": "P8PP",
+      "name": "Peugeot 208 T16 Pikes Peak (2013)",
+      "category": "Unlimited hillclimb prototype / circuit setup",
+      "date": "2026-12-31",
+      "lapSeconds": 103.1,
+      "maxLapMph": 174.02734375,
+      "averageLapMph": 121.65571577958293,
+      "topKph": 280.113867,
+      "acceleration100": 1.65,
+      "powerHp": 875,
+      "testsPassed": 2,
+      "testsTotal": 2,
+      "track": "TOPSTNT.TRK",
+      "replay": "P8PP31.RPL",
+      "replayPath": "replays/P8PP31.RPL",
+      "reportPath": "reports/HRT_NATIVE_P8PP.html",
+      "thumbnail": "thumbnails/P8PP_VGA.png",
+      "source": "native",
+      "note": "V31 flat and TOP STUNTS native tests. 2062 finish ticks at 20 Hz; strict OWOOT pass. Power figure refers to the real prototype."
     }
   ]
 }

@@ -1059,6 +1059,37 @@
       "native_report": "homologation/reports/HRT_NATIVE_SH85.html",
       "native_replay": "homologation/replays/SHTOP37.RPL",
       "youtubeUrl": "https://youtu.be/AGjVCU7VRSE"
+    },
+    {
+      "id": "peugeot-208-t16-pikes-peak-2013",
+      "number": "31",
+      "title": "Peugeot 208 T16 Pikes Peak (2013)",
+      "subtitle": "P8PP · V31 · Unlimited hillclimb prototype",
+      "car": "Peugeot 208 T16 Pikes Peak",
+      "description": "A tribute to Sébastien Loeb’s 2013 hillclimb prototype. The distinctive headlights, double rear wing, deeply sculpted diffuser and four-colour livery were shaped from period photographs, with a photo-derived digital cockpit and a circuit-oriented six-speed setup.",
+      "archive": "packs/peugeot-208-t16-pikes-peak-2013/Peugeot_208_T16_Pikes_Peak_2013_P8PP_V31_Stunts_ReStunts.zip",
+      "cover": "packs/peugeot-208-t16-pikes-peak-2013/cover_v31.png",
+      "version": "V31",
+      "platform": "Stunts 1.1 VGA / ReStunts",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Hillclimb",
+        "AWD",
+        "6-speed",
+        "Photo-derived cockpit",
+        "High grip"
+      ],
+      "install": "Back up existing P8PP files, then copy CARP8PP.RES, STP8PP.3SH, STDAP8PP.VSH and STDBP8PP.VSH into your own Stunts data directory.",
+      "bytes": 31943,
+      "sha256": "56a09e5186ac18c494dc5494f81e3e51ba6071d3509ba88ae3892ea183b9f4a1",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "P8PP V31 · NATIVE ReSTUNTS FINISH CAPTURE",
+      "cover_alt": "Peugeot 208 T16 Pikes Peak at TOP STUNTS finish",
+      "notes": "Native tests at 20 Hz: 0–100 km/h in 1.65 s; observed flat maximum 280.11 km/h. TOP STUNTS 1:43.10. Fourth in the mixed-protocol historical exhibition archive, not competition ranking.",
+      "native_report": "homologation/reports/HRT_NATIVE_P8PP.html",
+      "native_replay": "homologation/replays/P8PP31.RPL"
     }
   ],
   "replay_collections": [
