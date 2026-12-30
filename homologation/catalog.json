@@ -418,7 +418,8 @@
       "reportPath": "reports/HRT_NATIVE_P8PP.html",
       "thumbnail": "thumbnails/P8PP_VGA.png",
       "source": "native",
-      "note": "V31 flat and TOP STUNTS native tests. 2062 finish ticks at 20 Hz; strict OWOOT pass. Power figure refers to the real prototype."
+      "note": "V31 flat and TOP STUNTS native tests. 2062 finish ticks at 20 Hz; strict OWOOT pass. Power figure refers to the real prototype.",
+      "youtubeUrl": "https://youtu.be/DH4xvBJ0e5k"
     }
   ]
 }
