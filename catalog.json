@@ -1091,6 +1091,35 @@
       "native_report": "homologation/reports/HRT_NATIVE_P8PP.html",
       "native_replay": "homologation/replays/P8PP31.RPL",
       "youtubeUrl": "https://youtu.be/DH4xvBJ0e5k"
+    },
+    {
+      "id": "toyota-auris-andros-prost",
+      "number": "32",
+      "title": "Toyota Auris Andros (Alain Prost)",
+      "subtitle": "AUR8 · V39 · Ice racing",
+      "car": "Toyota Auris Andros",
+      "description": "Inspired by Alain Prost’s 2007–08 Andros Trophy Auris. The widened wings, silver-and-white livery and wraparound rear lamps follow period photographs. An original photo-based steering wheel and a moving red centre marker complete the cockpit.",
+      "archive": "packs/toyota-auris-andros-prost/AUR8_Toyota_Auris_Andros_Prost_V39.zip",
+      "cover": "packs/toyota-auris-andros-prost/cover_v39.png",
+      "version": "V39",
+      "platform": "Stunts 1.1 VGA / ReStunts",
+      "author": "Alain il Professore · Hyperion Racing Team",
+      "tags": [
+        "Ice racing",
+        "Andros Trophy",
+        "Photo-based cockpit",
+        "Mixed setup"
+      ],
+      "install": "Back up existing AUR8 files, then copy CARAUR8.RES, STAUR8.3SH, STDAAUR8.VSH and STDBAUR8.VSH into your own Stunts data directory.",
+      "bytes": 22991,
+      "sha256": "ea6d78466599d0920e2e443d8e39a84bc0c1eb0c09a8e21b8c4c4b29832a86a8",
+      "download_enabled": true,
+      "cover_width": 320,
+      "cover_height": 200,
+      "cover_caption": "AUR8 V39 · SOURCE-DERIVED 3SH RENDER",
+      "cover_alt": "Toyota Auris Andros V39 front three-quarter view",
+      "notes": "Mixed setup: 0–100 km/h in 2.90 s, observed flat maximum 205.23 km/h. V39 reproduced strict native OWOOT test laps on asphalt (3:01.60) and ice (3:42.65), three times each.",
+      "native_report": "homologation/reports/HRT_NATIVE_AUR8.html"
     }
   ],
   "replay_collections": [

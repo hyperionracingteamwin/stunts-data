@@ -420,6 +420,25 @@
       "source": "native",
       "note": "V31 flat and TOP STUNTS native tests. 2062 finish ticks at 20 Hz; strict OWOOT pass. Power figure refers to the real prototype.",
       "youtubeUrl": "https://youtu.be/DH4xvBJ0e5k"
+    },
+    {
+      "code": "AUR8",
+      "name": "Toyota Auris Andros (Alain Prost)",
+      "category": "Ice racing / mixed setup",
+      "date": "2026-12-31",
+      "lapSeconds": null,
+      "maxLapMph": null,
+      "averageLapMph": null,
+      "topKph": 205.23,
+      "acceleration100": 2.9,
+      "powerHp": null,
+      "testsPassed": 2,
+      "testsTotal": 2,
+      "track": "AUR8ASPH.TRK / AUR8ICE.TRK",
+      "reportPath": "reports/HRT_NATIVE_AUR8.html",
+      "thumbnail": "thumbnails/AUR8_GAME.png",
+      "source": "native",
+      "note": "V39 native repeated engineering loops: asphalt 3:01.60 and ice 3:42.65; neither is a TOP STUNTS ranking lap. Prior flat results use identical CARAUR8.RES."
     }
   ]
 }
