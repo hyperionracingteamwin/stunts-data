@@ -1048,8 +1048,8 @@
         "Unified resources"
       ],
       "install": "Back up existing SH85 files, then copy CARSH85.RES, STSH85.3SH, STDASH85.VSH and STDBSH85.VSH into your own Stunts data directory. No executable patch required.",
-      "bytes": 12071,
-      "sha256": "02378ec720c0a5485d581d7f299f3a50dd726b8af7886f575d7cf52c783c5869",
+      "bytes": 12201,
+      "sha256": "67a55327f7f3bb9359e8b407ef56c92679ea0c6543c81839a3ee74791f008251",
       "download_enabled": true,
       "cover_width": 320,
       "cover_height": 200,
