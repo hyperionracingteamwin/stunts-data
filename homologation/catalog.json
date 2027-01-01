@@ -440,6 +440,28 @@
       "source": "native",
       "note": "V39 native repeated engineering loops: asphalt 3:01.60 and ice 3:42.65; neither is a TOP STUNTS ranking lap. Prior flat results use identical CARAUR8.RES. TOPICE lap: 2:05.10, 127.49 mph on an ice straight.",
       "youtubeUrl": "https://youtu.be/2x46_NzMGMA"
+    },
+    {
+      "code": "HBRV",
+      "name": "Lamborghini Bravo (1974)",
+      "category": "Concept supercar · personal Stunts interpretation",
+      "date": "2027-01-01",
+      "lapSeconds": 119.7,
+      "maxLapMph": 151.046875,
+      "averageLapMph": 104.34262740183793,
+      "topKph": null,
+      "acceleration100": 7.25,
+      "powerHp": null,
+      "testsPassed": 3,
+      "testsTotal": 3,
+      "track": "TOPSTNT.TRK",
+      "replay": "TOPBRV08.RPL",
+      "replayPath": "replays/TOPBRV08.RPL",
+      "reportPath": "reports/HRT_NATIVE_HBRV.html",
+      "thumbnail": "thumbnails/HBRV_VGA.png",
+      "source": "native",
+      "note": "Three deterministic native DOS BB 1.1 OWOOT test runs on TOP STUNTS, all 2394 finish ticks, zero penalty and identical physical trace. The CAR RES is unchanged from the earlier BRVDYNO1 native run, with 0–100 km/h in 7.25 s and peak 156.27 mph on that test lap. Flat maximum has not been measured. Historical mixed-protocol THE STUNG benchmark archive: 12th of 27.",
+      "youtubeUrl": "https://youtu.be/XPSHkMWxq1A"
     }
   ]
 }
