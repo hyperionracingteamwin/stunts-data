@@ -1126,12 +1126,12 @@
       "id": "lamborghini-bravo-1974",
       "number": "33",
       "title": "Lamborghini Bravo (1974)",
-      "subtitle": "HBRV · V20 · Bertone concept",
+      "subtitle": "HBRV · V21 · Bertone concept",
       "car": "Lamborghini Bravo",
-      "description": "A future that never came — except in Stunts. Alain il Professore’s personal interpretation of Marcello Gandini’s 1974 Bertone concept, inspired by the rotating car in the original Stunts intro. A wedge-shaped body, black beltline, louvred engine cover, period-inspired VGA cockpit and twelve paintjobs.",
-      "archive": "packs/lamborghini-bravo-1974/HBRV_Lamborghini_Bravo_V20.zip",
+      "description": "A future that never came — except in Stunts. Alain il Professore’s personal interpretation of Marcello Gandini’s 1974 Bertone concept, inspired by the rotating car in the original Stunts intro. A wedge-shaped body, black beltline, louvred engine cover, period-inspired VGA cockpit and twelve paintjobs. V21 refines only the animated graphite-and-metal shift gate; the complete V20 release remains available.",
+      "archive": "packs/lamborghini-bravo-1974/HBRV_Lamborghini_Bravo_V21.zip",
       "cover": "packs/lamborghini-bravo-1974/cover_v20.png",
-      "version": "V20",
+      "version": "V21",
       "platform": "Stunts 1.1 VGA / ReStunts",
       "author": "Alain il Professore · Hyperion Racing Team",
       "tags": [
@@ -1142,17 +1142,19 @@
         "Photo-based cockpit"
       ],
       "install": "Back up existing HBRV files and copy CARHBRV.RES, STHBRV.3SH, STDAHBRV.VSH and STDBHBRV.VSH into your own Stunts data directory.",
-      "bytes": 29332,
-      "sha256": "bdcf69673fcc17e4a89537f4efc8ad1b7ac2cc099e2512bbe111b018315f5118",
+      "bytes": 28847,
+      "sha256": "6eab10ea723aeefa6ace1da3f5c148a8380aeedb56d7751a27308e133a24cd1e",
       "download_enabled": true,
       "cover_width": 320,
       "cover_height": 200,
-      "cover_caption": "HBRV V20 · NATIVE ReSTUNTS CAPTURE",
-      "cover_alt": "Lamborghini Bravo HBRV V20 on TOP STUNTS, native front three-quarter capture",
-      "notes": "Three DOSBox BB 1.1 OWOOT test runs on TOP STUNTS: 1:59.70, zero penalty and identical physical trace; peak 151.05 mph. Corrected V20 rear group visibility; paintjobs, physics and cockpit retained.",
-      "native_report": "homologation/reports/HRT_NATIVE_HBRV.html",
+      "cover_caption": "HBRV V20/V21 · NATIVE ReSTUNTS CAPTURE · IDENTICAL BODY",
+      "cover_alt": "Lamborghini Bravo on TOP STUNTS, native front three-quarter capture of the unchanged V20/V21 body",
+      "notes": "V21 cockpit-only update: graphite shift gate, native restoration, 2,415 frames checked (2,196 exact resting frames, 219 animated; zero changed dashboard pixels outside the target). Three DOS BB 1.1 OWOOT test runs on TOP STUNTS: 1:59.70, zero penalty and identical physical trace. V20 remains available unchanged.",
+      "native_report": "packs/lamborghini-bravo-1974/HRT_NATIVE_HBRV_V21.html",
       "native_replay": "homologation/replays/TOPBRV08.RPL",
-      "youtubeUrl": "https://youtu.be/XPSHkMWxq1A"
+      "youtubeUrl": "https://youtu.be/XPSHkMWxq1A",
+      "previous_archive": "packs/lamborghini-bravo-1974/HBRV_Lamborghini_Bravo_V20.zip",
+      "previous_version": "V20"
     }
   ],
   "replay_collections": [

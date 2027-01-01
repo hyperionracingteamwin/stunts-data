@@ -1,0 +1,71 @@
+[
+  {
+    "attempt": 1,
+    "paintjob": 0,
+    "valid": true,
+    "finish_tick": 2394,
+    "penalty": 0,
+    "phys_ticks_compared": 2414,
+    "mismatch": [],
+    "trace_sha": "2aa8981dc89cf6f375df1721cb66dd00bbb6e542d70a5504497398aa18131797",
+    "verdict": {
+      "valid": true,
+      "reason": "OWOOT automatique",
+      "ticks": 2394,
+      "end": 2394,
+      "penalty": 0,
+      "max_mph": 151.046875,
+      "slide_ticks": 177,
+      "offroad_ticks": 0,
+      "slalom_faults": 0,
+      "missing_gates": 0,
+      "first_fault": null
+    }
+  },
+  {
+    "attempt": 2,
+    "paintjob": 0,
+    "valid": true,
+    "finish_tick": 2394,
+    "penalty": 0,
+    "phys_ticks_compared": 2414,
+    "mismatch": [],
+    "trace_sha": "2aa8981dc89cf6f375df1721cb66dd00bbb6e542d70a5504497398aa18131797",
+    "verdict": {
+      "valid": true,
+      "reason": "OWOOT automatique",
+      "ticks": 2394,
+      "end": 2394,
+      "penalty": 0,
+      "max_mph": 151.046875,
+      "slide_ticks": 177,
+      "offroad_ticks": 0,
+      "slalom_faults": 0,
+      "missing_gates": 0,
+      "first_fault": null
+    }
+  },
+  {
+    "attempt": 3,
+    "paintjob": 11,
+    "valid": true,
+    "finish_tick": 2394,
+    "penalty": 0,
+    "phys_ticks_compared": 2414,
+    "mismatch": [],
+    "trace_sha": "2aa8981dc89cf6f375df1721cb66dd00bbb6e542d70a5504497398aa18131797",
+    "verdict": {
+      "valid": true,
+      "reason": "OWOOT automatique",
+      "ticks": 2394,
+      "end": 2394,
+      "penalty": 0,
+      "max_mph": 151.046875,
+      "slide_ticks": 177,
+      "offroad_ticks": 0,
+      "slalom_faults": 0,
+      "missing_gates": 0,
+      "first_fault": null
+    }
+  }
+]

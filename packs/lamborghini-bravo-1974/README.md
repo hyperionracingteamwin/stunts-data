@@ -1,3 +1,11 @@
+# Lamborghini Bravo (1974) — current V21
+
+**V21 cockpit-only update** — [Download V21](HBRV_Lamborghini_Bravo_V21.zip) · [Native V21 gear animation report and cockpit images](HRT_NATIVE_HBRV_V21.html) · [Download the original V20, unchanged](HBRV_Lamborghini_Bravo_V20.zip).
+
+The graphite-metal gate now appears only during native gear changes and restores the original carpet afterwards. All other car resources and physics are identical; three DOS BB 1.1 tests repeated the same 1:59.70 OWOOT lap. Existing V20 users may update only STDAHBRV.VSH after backing up.
+
+---
+
 # Lamborghini Bravo (1974) — HBRV V20
 
 A personal Stunts interpretation of Marcello Gandini’s Lamborghini Bravo concept for Bertone. The original Stunts intro's rotating car inspired this edition. The sharply wedged body, black beltline, louvred engine cover and classic dashboard are brought to life in a playable model with twelve paintjobs. The Bravo represents a future that never quite came — except in Stunts.
