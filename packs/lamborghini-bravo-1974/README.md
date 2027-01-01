@@ -31,4 +31,4 @@ See `SHA256.txt` for the four release data files. Verify your downloads against 
 
 ## THE STUNG
 
-[Watch A Future That Never Came](https://youtu.be/XPSHkMWxq1A) · native replay test and period-inspired promotional artwork. The transparent render comes from the actual game model; the retro-futurist poster is an illustration, not gameplay.
+[Watch the updated V21 A Future That Never Came](https://youtu.be/iz-XpHWe8F8) · native replay test and period-inspired promotional artwork. The transparent render comes from the actual game model; the retro-futurist poster is an illustration, not gameplay.

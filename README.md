@@ -29,4 +29,4 @@ Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.githu
 
 29. [Toyota Prius GT (2004) — PR20 V66](packs/toyota-prius-gt-2004/) — a unified Stunts 1.1 / ReStunts pack; [native report](homologation/reports/HRT_NATIVE_PR20.html), [TOP STUNTS replay](homologation/replays/PRIUGT66.RPL), [The Stung road test](https://youtu.be/7xdkD7wTPqY).
 
-33. [Lamborghini Bravo (1974) — HBRV V20](packs/lamborghini-bravo-1974/) — twelve paintjobs, period-inspired VGA cockpit and a [native TOP STUNTS report](homologation/reports/HRT_NATIVE_HBRV.html) with the verified [1:59.70 replay](homologation/replays/TOPBRV08.RPL) and [THE STUNG](https://youtu.be/XPSHkMWxq1A).
+33. [Lamborghini Bravo (1974) — HBRV V21](packs/lamborghini-bravo-1974/) — twelve paintjobs, period-inspired VGA cockpit and a [native TOP STUNTS report](packs/lamborghini-bravo-1974/HRT_NATIVE_HBRV_V21.html) with the verified [1:59.70 replay](homologation/replays/TOPBRV08.RPL) and [THE STUNG](https://youtu.be/iz-XpHWe8F8).
