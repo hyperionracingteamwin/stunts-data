@@ -2,6 +2,8 @@
 
 Hyperion Racing Team’s [Stunts Mod Garage](https://hyperionracingteamwin.github.io/stunts-data/) hosts custom car packs and competition replays for Stunts.
 
+[France Stunts Competition](https://hyperionracingteam.win/fsc) — race online in the current season.
+
 1. Back to the Future — DeLorean BACK / Hill Valley
 2. Guns N’ Roses — November Rain Edition
 3. Renault 5 Turbo — 1982 Prost Edition
